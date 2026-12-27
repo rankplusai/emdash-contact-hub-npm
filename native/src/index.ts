@@ -1,4 +1,4 @@
-import { definePlugin } from "emdash";
+import { definePlugin, PluginRouteError } from "emdash";
 import type { PluginContext, PluginDescriptor, PluginRoute } from "emdash";
 
 import { type Answer, answer } from "../../core/src/checks.ts";
@@ -87,7 +87,14 @@ export function createPlugin() {
 				methods: ["GET"],
 				request: { body: "none" },
 				cacheControl: PANEL_CACHE,
-				handler: async (ctx) => panelRoute(ctx.request.url),
+				handler: async (ctx) => {
+					try {
+						return panelRoute(ctx.request.url);
+					} catch {
+						// A cached page of before an update: nothing the site's log should call an error.
+						throw PluginRouteError.notFound();
+					}
+				},
 			},
 			load: {
 				...OWNER,

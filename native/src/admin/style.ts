@@ -117,7 +117,7 @@ color-scheme: light; container: rpch / inline-size; color: var(--ink); backgroun
 .rpch-who p { color: var(--muted); font-size: 13.5px; text-align: start; overflow-wrap: anywhere; }
 .rpch-name { border: 0; background: none; padding: 0; margin-inline-end: 8px; font-weight: 700; font-size: 15.5px; cursor: pointer; text-align: start; overflow-wrap: anywhere; }
 .rpch-app .rpch-name:hover { color: var(--accent-text); }
-.rpch-off .rpch-who { opacity: .65; }
+.rpch-off .rpch-name { color: var(--muted); }
 .rpch-acts { display: flex; gap: 14px; }
 
 .rpch-day { display: grid; grid-template-columns: 40px 88px minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 10px 16px; }

@@ -29,7 +29,7 @@ export function IconBtn({ onClick, k, off, name, label }: Press & { name: string
 }
 /** A link that can be tried, once there is one. */
 export function Test({ url, name }: { url?: string; name: string }) {
-	return <a className={cls("btn", "sm")} href={url || undefined} aria-disabled={!url || undefined} target="_blank" rel="noopener" aria-label={`${T("Test")}: ${name}`}>{T("Test")}</a>;
+	return <a className={cls("btn", "sm")} href={url || undefined} role={url ? undefined : "link"} aria-disabled={!url || undefined} target="_blank" rel="noopener" aria-label={`${T("Test")}: ${name}`}>{T("Test")}</a>;
 }
 
 export const Hidden = ({ children }: { children: ReactNode }) => <span className="rpch-sr">{children}</span>;

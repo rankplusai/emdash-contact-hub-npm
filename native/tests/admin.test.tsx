@@ -117,6 +117,14 @@ describe("by keyboard and by ear", () => {
 		expect(nameOf(field("hours.1.1.1"))).toBe("Closes at (Monday)");
 		expect(button("Remove these hours (Monday)")).toBeTruthy();
 	});
+	it("calls a test link a link also while it has no address, so that its name is read", async () => {
+		await show();
+		await press("Channels");
+		const tests = [...box.querySelectorAll('a[aria-label^="Test: "]')];
+		const empty = tests.filter((a) => !a.hasAttribute("href"));
+		expect(empty.length).toBeGreaterThan(0);
+		for (const a of empty) expect([a.getAttribute("role"), a.getAttribute("aria-disabled")], a.getAttribute("aria-label")!).toEqual(["link", "true"]);
+	});
 	it("goes to the list's title when a branch is left or deleted", async () => {
 		vi.stubGlobal("confirm", () => true);
 		await show(shop());

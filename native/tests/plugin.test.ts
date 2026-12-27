@@ -121,6 +121,14 @@ describe("the public routes", () => {
 	});
 });
 
+it("answers an address of another version's panel with not found, and logs no error", async () => {
+	const error = vi.spyOn(console, "error").mockImplementation(() => {});
+	const response = await host.request("panel?v=0.0.1");
+	expect(response.status).toBe(404);
+	expect(response.headers.get("cache-control")).toContain("no-store");
+	expect(error).not.toHaveBeenCalled();
+});
+
 describe("the owner's routes", () => {
 	it.each(["load", "check", "save"])("%s is for signed-in people who may manage plugins", async (route) => {
 		const init = { method: "POST", headers: { "Content-Type": "application/json", "X-EmDash-Request": "1" }, body: "{}" };
