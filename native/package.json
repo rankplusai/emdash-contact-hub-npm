@@ -1,6 +1,6 @@
 {
 	"name": "@rankplus/emdash-contact-hub",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Contact hub for EmDash sites: phone, WhatsApp, directions, opening hours and booking in one panel, for one branch or many.",
 	"keywords": ["emdash", "emdash-plugin", "contact", "whatsapp", "opening-hours"],
 	"homepage": "https://www.rankplus.io/",

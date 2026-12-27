@@ -113,7 +113,7 @@ describe("the public routes", () => {
 	});
 
 	it("answer as the loader reads them, and may be cached", async () => {
-		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.0-/), enabled: false });
+		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.1-/), enabled: false });
 		await save(shop(), null);
 		expect(await data("config?lang=he")).toMatchObject({ enabled: true, cfg: { lang: "he", name: "Example Bakery" } });
 		expect(await data("panel")).toMatchObject({ css: expect.stringContaining("rpch"), js: expect.stringContaining("RPCHEmdash") });
