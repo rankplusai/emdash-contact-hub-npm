@@ -1,0 +1,1912 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact+ - Contact Hub By Rank+ 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.rankplus.io/en/contact/\n"
+"POT-Creation-Date: 2026-12-25 14:48+0200\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: contactplus-hub-by-rankplus\n"
+
+#: includes/class-rpch-about.php:44 includes/class-rpch-strings.php:329
+msgid "Support"
+msgstr "Support"
+
+#: includes/class-rpch-about.php:45
+msgid "Rate this plugin"
+msgstr "Plugin bewerten"
+
+#: includes/class-rpch-about.php:53 includes/class-rpch-strings.php:331
+msgid "(opens in a new tab)"
+msgstr "(öffnet in einem neuen Tab)"
+
+#: includes/class-rpch-about.php:82
+msgid "Is Contact+ working well for you?"
+msgstr "Funktioniert Contact+ gut für dich?"
+
+#: includes/class-rpch-about.php:83
+msgid ""
+"A short review on WordPress.org helps other site owners find it. It takes "
+"about a minute."
+msgstr "Eine kurze Rezension auf WordPress.org hilft anderen Website-Betreibern, das Plugin zu finden. Das dauert etwa eine Minute."
+
+#: includes/class-rpch-about.php:84 includes/class-rpch-strings.php:330
+msgid "Rate on WordPress.org"
+msgstr "Auf WordPress.org bewerten"
+
+#: includes/class-rpch-about.php:85
+msgid "Maybe later"
+msgstr "Vielleicht später"
+
+#: includes/class-rpch-about.php:85
+msgid "I already did"
+msgstr "Schon erledigt"
+
+#: includes/class-rpch-about.php:85
+msgid "Don’t ask again"
+msgstr "Nicht mehr fragen"
+
+#: includes/class-rpch-about.php:94 includes/class-rpch-admin.php:188
+msgid "You are not allowed to change these settings."
+msgstr "Du darfst diese Einstellungen nicht ändern."
+
+#: includes/class-rpch-admin.php:37
+msgid ""
+"The plugin sends nothing to its makers and sets no cookies. What your "
+"contact form collects is described by your form plugin."
+msgstr ""
+"Das Plugin sendet nichts an seine Entwickler und setzt keine Cookies. Welche "
+"Daten dein Kontaktformular erfasst, beschreibt dein Formular-Plugin."
+
+#: includes/class-rpch-admin.php:39
+msgid ""
+"When you choose a branch in the contact panel, your browser keeps that "
+"choice, so the panel opens on the same branch next time. The choice is not "
+"sent to us, and you can remove it by clearing the data of this site in your "
+"browser."
+msgstr ""
+"Wenn du im Kontaktfenster eine Filiale wählst, merkt sich dein Browser diese "
+"Auswahl, damit das Fenster beim nächsten Mal mit derselben Filiale öffnet. "
+"Die Auswahl wird nicht an uns gesendet. Du kannst sie entfernen, indem du "
+"die Daten dieser Website in deinem Browser löschst."
+
+#: includes/class-rpch-admin.php:40
+msgid ""
+"We ask for your location only when you press “Nearest to me”. The distance "
+"to our branches is worked out in your browser. Your location is not sent to "
+"us and not saved."
+msgstr ""
+"Wir fragen nur nach deinem Standort, wenn du auf „In meiner Nähe“ klickst. "
+"Die Entfernung zu unseren Filialen wird in deinem Browser berechnet. Dein "
+"Standort wird weder an uns gesendet noch gespeichert."
+
+#: includes/class-rpch-admin.php:41
+msgid ""
+"The contact panel has links to other services, such as chat, maps, ordering "
+"and social networks. A service receives information about you only when you "
+"press its link, and then its own privacy policy applies."
+msgstr ""
+"Das Kontaktfenster enthält Links zu anderen Diensten, zum Beispiel für Chat, "
+"Karten, Bestellungen und soziale Netzwerke. Ein Dienst erhält erst dann "
+"Informationen über dich, wenn du auf seinen Link klickst. Dann gilt dessen "
+"eigene Datenschutzerklärung."
+
+#: includes/class-rpch-admin.php:45 includes/class-rpch-admin.php:65
+#: includes/class-rpch-admin.php:97 includes/class-rpch-block.php:48
+msgid "Contact Hub"
+msgstr "Contact Hub"
+
+#: includes/class-rpch-admin.php:54 includes/class-rpch-config.php:181
+#: includes/class-rpch-strings.php:133
+msgid "Branches"
+msgstr "Filialen"
+
+#: includes/class-rpch-admin.php:55 includes/class-rpch-strings.php:95
+msgid "Channels"
+msgstr "Kanäle"
+
+#: includes/class-rpch-admin.php:56 includes/class-rpch-strings.php:171
+msgid "Forms"
+msgstr "Formulare"
+
+#: includes/class-rpch-admin.php:57 includes/class-rpch-strings.php:192
+msgid "Design"
+msgstr "Design"
+
+#: includes/class-rpch-admin.php:58 includes/class-rpch-strings.php:228
+msgid "Ways to open"
+msgstr "Öffnungswege"
+
+#: includes/class-rpch-admin.php:68
+msgid "A form does not work"
+msgstr "Ein Formular funktioniert nicht"
+
+#: includes/class-rpch-admin.php:80
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-rpch-admin.php:99
+msgid "These screens need JavaScript."
+msgstr "Diese Ansichten benötigen JavaScript."
+
+#. translators: %d: page number
+#: includes/class-rpch-admin.php:148
+#, php-format
+msgid "Page %d"
+msgstr "Seite %d"
+
+#: includes/class-rpch-admin.php:198
+msgid "The settings did not arrive complete. Try again."
+msgstr "Die Einstellungen kamen nicht vollständig an. Versuch es noch einmal."
+
+#: includes/class-rpch-admin.php:215
+msgid ""
+"These settings were changed somewhere else in the meantime. Reload this page "
+"and make your change again."
+msgstr ""
+"Diese Einstellungen wurden inzwischen an anderer Stelle geändert. Lade die "
+"Seite neu und nimm deine Änderung noch einmal vor."
+
+#: includes/class-rpch-admin.php:259
+msgid "You are not allowed to create pages."
+msgstr "Du darfst keine Seiten erstellen."
+
+#: includes/class-rpch-admin.php:263
+msgid "Locations"
+msgstr "Standorte"
+
+#: includes/class-rpch-admin.php:285 includes/class-rpch-strings.php:322
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+#: includes/class-rpch-block.php:49
+msgid "Branches, opening hours and ways to get in touch."
+msgstr "Filialen, Öffnungszeiten und Kontaktwege."
+
+#: includes/class-rpch-block.php:50 includes/class-rpch-strings.php:145
+msgid "Show"
+msgstr "Anzeigen"
+
+#: includes/class-rpch-block.php:51 includes/class-rpch-strings.php:152
+msgid "Branch"
+msgstr "Filiale"
+
+#: includes/class-rpch-block.php:52 includes/class-rpch-strings.php:266
+msgid "All branches"
+msgstr "Alle Filialen"
+
+#: includes/class-rpch-block.php:53
+msgid "Visitors see your saved Contact Hub details here."
+msgstr "Besucher sehen hier deine in Contact Hub gespeicherten Angaben."
+
+#: includes/class-rpch-block.php:62
+msgid "Branches with hours and links"
+msgstr "Filialen mit Zeiten und Links"
+
+#: includes/class-rpch-block.php:63 includes/class-rpch-block.php:209
+#: includes/class-rpch-config.php:202 includes/class-rpch-rankplus.php:411
+#: includes/class-rpch-strings.php:107
+msgid "Opening hours"
+msgstr "Öffnungszeiten"
+
+#: includes/class-rpch-block.php:64
+msgid "Ordering links"
+msgstr "Bestell-Links"
+
+#: includes/class-rpch-block.php:65
+msgid "Addresses and directions"
+msgstr "Adressen und Wegbeschreibung"
+
+#: includes/class-rpch-block.php:66 includes/class-rpch-strings.php:160
+msgid "Social profiles"
+msgstr "Social-Media-Profile"
+
+#: includes/class-rpch-block.php:67 includes/class-rpch-strings.php:245
+msgid "A button that opens the panel"
+msgstr "Ein Button, der das Fenster öffnet"
+
+#: includes/class-rpch-block.php:113 includes/class-rpch-rankplus.php:370
+#: includes/class-rpch-strings.php:207
+msgid "Contact us"
+msgstr "Kontakt aufnehmen"
+
+#: includes/class-rpch-block.php:183
+msgid "All contact options"
+msgstr "Alle Kontaktmöglichkeiten"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-config.php:152
+#: includes/class-rpch-config.php:155 includes/class-rpch-rankplus.php:404
+#: includes/class-rpch-strings.php:203
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/class-rpch-channels.php:22
+msgid "Call"
+msgstr "Anrufen"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-channels.php:23
+#: includes/class-rpch-channels.php:25
+msgctxt "example phone number"
+msgid "(212) 555-0142"
+msgstr "+1 212-555-0142"
+
+#: includes/class-rpch-channels.php:24 includes/class-rpch-rankplus.php:409
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/class-rpch-channels.php:25
+msgid "Text message"
+msgstr "SMS"
+
+#: includes/class-rpch-channels.php:36
+msgctxt "food delivery service"
+msgid "10bis"
+msgstr "10bis"
+
+#: includes/class-rpch-channels.php:37
+msgctxt "restaurant ordering service"
+msgid "Tabit"
+msgstr "Tabit"
+
+#: includes/class-rpch-channels.php:38
+msgctxt "table booking service"
+msgid "Ontopo"
+msgstr "Ontopo"
+
+#: includes/class-rpch-channels.php:39 includes/class-rpch-channels.php:48
+msgid "Your own link"
+msgstr "Eigener Link"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:199
+msgid "Order online"
+msgstr "Online bestellen"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:201
+msgid "Book a table"
+msgstr "Tisch reservieren"
+
+#: includes/class-rpch-config.php:110 includes/class-rpch-strings.php:158
+msgid "Directions"
+msgstr "Route"
+
+#: includes/class-rpch-config.php:172
+msgid "Contact options"
+msgstr "Kontaktmöglichkeiten"
+
+#: includes/class-rpch-config.php:173 includes/class-rpch-strings.php:325
+msgid "Close"
+msgstr "Schließen"
+
+#: includes/class-rpch-config.php:174 includes/class-rpch-strings.php:129
+msgid "Back"
+msgstr "Zurück"
+
+#: includes/class-rpch-config.php:175
+msgid "Open contact options"
+msgstr "Kontaktmöglichkeiten öffnen"
+
+#: includes/class-rpch-config.php:176
+msgid "Close contact options"
+msgstr "Kontaktmöglichkeiten schließen"
+
+#: includes/class-rpch-config.php:177 includes/class-rpch-strings.php:284
+msgid "Contact"
+msgstr "Kontakt"
+
+#: includes/class-rpch-config.php:178
+msgctxt "tab"
+msgid "Order"
+msgstr "Bestellen"
+
+#: includes/class-rpch-config.php:179
+msgctxt "tab"
+msgid "Hours"
+msgstr "Zeiten"
+
+#: includes/class-rpch-config.php:180
+msgctxt "tab"
+msgid "Message"
+msgstr "Nachricht"
+
+#: includes/class-rpch-config.php:182
+msgid "Change branch"
+msgstr "Filiale wechseln"
+
+#: includes/class-rpch-config.php:183
+msgid "Choose a branch"
+msgstr "Filiale wählen"
+
+#: includes/class-rpch-config.php:184
+msgid "Opening hours: which branch?"
+msgstr "Öffnungszeiten: welche Filiale?"
+
+#: includes/class-rpch-config.php:185
+msgid "Order: which branch?"
+msgstr "Bestellen: welche Filiale?"
+
+#: includes/class-rpch-config.php:186
+msgid "Directions: which branch?"
+msgstr "Route: welche Filiale?"
+
+#: includes/class-rpch-config.php:187
+msgid "Message: which branch?"
+msgstr "Nachricht: welche Filiale?"
+
+#: includes/class-rpch-config.php:188
+msgid "Search by city or street"
+msgstr "Nach Ort oder Straße suchen"
+
+#: includes/class-rpch-config.php:189
+msgid "Nearest to me"
+msgstr "In meiner Nähe"
+
+#: includes/class-rpch-config.php:190
+msgid "Finding your location…"
+msgstr "Dein Standort wird ermittelt…"
+
+#: includes/class-rpch-config.php:191
+msgid "Your location stays in this browser. We do not save it."
+msgstr "Dein Standort bleibt in diesem Browser. Wir speichern ihn nicht."
+
+#: includes/class-rpch-config.php:192
+msgid "We could not get your location. Search or choose from the list."
+msgstr ""
+"Dein Standort konnte nicht ermittelt werden. Suche oder wähle aus der Liste."
+
+#. translators: %s: what the visitor searched for
+#: includes/class-rpch-config.php:194
+#, php-format
+msgid "No branch matches “%s”."
+msgstr "Keine Filiale passt zu „%s“."
+
+#: includes/class-rpch-config.php:195
+msgid "Show all branches"
+msgstr "Alle Filialen anzeigen"
+
+#. translators: %s: distance in kilometres
+#: includes/class-rpch-config.php:197
+#, php-format
+msgid "%s km"
+msgstr "%s km"
+
+#: includes/class-rpch-config.php:198
+msgid "Nearest"
+msgstr "Am nächsten"
+
+#: includes/class-rpch-config.php:200
+msgid "Order or book"
+msgstr "Bestellen oder reservieren"
+
+#: includes/class-rpch-config.php:203
+msgid "Send a message"
+msgstr "Nachricht senden"
+
+#: includes/class-rpch-config.php:204
+msgid "Write to us here"
+msgstr "Schreib uns hier"
+
+#: includes/class-rpch-config.php:205
+msgid "Follow us"
+msgstr "Folge uns"
+
+#: includes/class-rpch-config.php:206 includes/class-rpch-rankplus.php:401
+msgid "Address"
+msgstr "Adresse"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:208
+#, php-format
+msgid "Hours are in local time. It is now %s there."
+msgstr "Zeiten in Ortszeit. Dort ist es jetzt %s Uhr."
+
+#: includes/class-rpch-config.php:209
+msgid "Open now"
+msgstr "Jetzt geöffnet"
+
+#: includes/class-rpch-config.php:210
+msgid "Closing soon"
+msgstr "Schließt bald"
+
+#: includes/class-rpch-config.php:211 includes/class-rpch-hours.php:75
+#: includes/class-rpch-strings.php:44
+msgid "Closed"
+msgstr "Geschlossen"
+
+#: includes/class-rpch-config.php:212
+msgid "24 hours a day"
+msgstr "Rund um die Uhr"
+
+#: includes/class-rpch-config.php:213 includes/class-rpch-hours.php:79
+#: includes/class-rpch-strings.php:45
+msgid "Open 24 hours"
+msgstr "24 Stunden geöffnet"
+
+#. translators: %s: a clock time. Follows "Closing soon".
+#: includes/class-rpch-config.php:215
+#, php-format
+msgid "at %s"
+msgstr "um %s"
+
+#. translators: %s: a clock time. Follows "Open now".
+#: includes/class-rpch-config.php:217
+#, php-format
+msgid "closes at %s"
+msgstr "schließt um %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:219
+#, php-format
+msgid "closes %1$s at %2$s"
+msgstr "schließt %1$s um %2$s"
+
+#. translators: %s: a clock time. Follows "Closed".
+#: includes/class-rpch-config.php:221
+#, php-format
+msgid "opens at %s"
+msgstr "öffnet um %s"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:223
+#, php-format
+msgid "opens tomorrow at %s"
+msgstr "öffnet morgen um %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:225
+#, php-format
+msgid "opens %1$s at %2$s"
+msgstr "öffnet %1$s um %2$s"
+
+#. translators: 1: date, 2: clock time
+#: includes/class-rpch-config.php:227
+#, php-format
+msgid "opens on %1$s at %2$s"
+msgstr "öffnet am %1$s um %2$s"
+
+#: includes/class-rpch-data.php:27
+msgid "Local business"
+msgstr "Lokales Unternehmen"
+
+#: includes/class-rpch-data.php:28
+msgid "Restaurant"
+msgstr "Restaurant"
+
+#: includes/class-rpch-data.php:29
+msgid "Café"
+msgstr "Café"
+
+#: includes/class-rpch-data.php:30
+msgid "Bakery"
+msgstr "Bäckerei"
+
+#: includes/class-rpch-data.php:31
+msgid "Bar or pub"
+msgstr "Bar oder Kneipe"
+
+#: includes/class-rpch-data.php:32
+msgid "Fast food"
+msgstr "Schnellrestaurant"
+
+#: includes/class-rpch-data.php:33
+msgid "Ice cream shop"
+msgstr "Eisdiele"
+
+#: includes/class-rpch-data.php:34
+msgid "Winery"
+msgstr "Weingut"
+
+#: includes/class-rpch-data.php:35 includes/class-rpch-strings.php:205
+msgid "Store"
+msgstr "Geschäft"
+
+#: includes/class-rpch-data.php:36
+msgid "Clothing store"
+msgstr "Bekleidungsgeschäft"
+
+#: includes/class-rpch-data.php:37
+msgid "Shoe store"
+msgstr "Schuhgeschäft"
+
+#: includes/class-rpch-data.php:38
+msgid "Jewelry store"
+msgstr "Juwelier"
+
+#: includes/class-rpch-data.php:39
+msgid "Bookstore"
+msgstr "Buchhandlung"
+
+#: includes/class-rpch-data.php:40
+msgid "Toy store"
+msgstr "Spielwarengeschäft"
+
+#: includes/class-rpch-data.php:41
+msgid "Electronics store"
+msgstr "Elektronikgeschäft"
+
+#: includes/class-rpch-data.php:42
+msgid "Furniture store"
+msgstr "Möbelhaus"
+
+#: includes/class-rpch-data.php:43
+msgid "Home goods store"
+msgstr "Haushaltswaren"
+
+#: includes/class-rpch-data.php:44
+msgid "Hardware store"
+msgstr "Baumarkt oder Eisenwaren"
+
+#: includes/class-rpch-data.php:45
+msgid "Sporting goods store"
+msgstr "Sportgeschäft"
+
+#: includes/class-rpch-data.php:46
+msgid "Pet store"
+msgstr "Zoohandlung"
+
+#: includes/class-rpch-data.php:47
+msgid "Florist"
+msgstr "Blumengeschäft"
+
+#: includes/class-rpch-data.php:48
+msgid "Grocery store"
+msgstr "Lebensmittelgeschäft"
+
+#: includes/class-rpch-data.php:49
+msgid "Convenience store"
+msgstr "Minimarkt"
+
+#: includes/class-rpch-data.php:50
+msgid "Beauty salon"
+msgstr "Kosmetikstudio"
+
+#: includes/class-rpch-data.php:51
+msgid "Hair salon"
+msgstr "Friseursalon"
+
+#: includes/class-rpch-data.php:52
+msgid "Nail salon"
+msgstr "Nagelstudio"
+
+#: includes/class-rpch-data.php:53
+msgid "Spa"
+msgstr "Spa"
+
+#: includes/class-rpch-data.php:54
+msgid "Gym"
+msgstr "Fitnessstudio"
+
+#: includes/class-rpch-data.php:55
+msgid "Dental clinic"
+msgstr "Zahnarztpraxis"
+
+#: includes/class-rpch-data.php:56
+msgid "Medical clinic"
+msgstr "Medizinische Praxis"
+
+#: includes/class-rpch-data.php:57
+msgid "Doctor"
+msgstr "Arztpraxis"
+
+#: includes/class-rpch-data.php:58
+msgid "Optician"
+msgstr "Optiker"
+
+#: includes/class-rpch-data.php:59
+msgid "Pharmacy"
+msgstr "Apotheke"
+
+#: includes/class-rpch-data.php:60
+msgid "Auto repair shop"
+msgstr "Autowerkstatt"
+
+#: includes/class-rpch-data.php:61
+msgid "Car dealer"
+msgstr "Autohaus"
+
+#: includes/class-rpch-data.php:62
+msgid "Car rental"
+msgstr "Autovermietung"
+
+#: includes/class-rpch-data.php:63
+msgid "Gas station"
+msgstr "Tankstelle"
+
+#: includes/class-rpch-data.php:64
+msgid "Accountant"
+msgstr "Steuerberatung und Buchhaltung"
+
+#: includes/class-rpch-data.php:65
+msgid "Lawyer"
+msgstr "Anwaltskanzlei"
+
+#: includes/class-rpch-data.php:66
+msgid "Insurance agency"
+msgstr "Versicherungsagentur"
+
+#: includes/class-rpch-data.php:67
+msgid "Real estate agency"
+msgstr "Immobilienbüro"
+
+#: includes/class-rpch-data.php:68
+msgid "Travel agency"
+msgstr "Reisebüro"
+
+#: includes/class-rpch-data.php:69
+msgid "Hotel"
+msgstr "Hotel"
+
+#: includes/class-rpch-data.php:70
+msgid "Guest house"
+msgstr "Pension"
+
+#: includes/class-rpch-data.php:71
+msgid "Child care"
+msgstr "Kinderbetreuung"
+
+#: includes/class-rpch-data.php:72
+msgid "Electrician"
+msgstr "Elektriker"
+
+#: includes/class-rpch-data.php:73
+msgid "Plumber"
+msgstr "Klempner"
+
+#: includes/class-rpch-data.php:74
+msgid "Heating and cooling"
+msgstr "Heizung und Klima"
+
+#: includes/class-rpch-data.php:75
+msgid "Building contractor"
+msgstr "Bauunternehmen"
+
+#: includes/class-rpch-data.php:76
+msgid "Locksmith"
+msgstr "Schlüsseldienst"
+
+#: includes/class-rpch-data.php:77
+msgid "Moving company"
+msgstr "Umzugsunternehmen"
+
+#: includes/class-rpch-data.php:78
+msgid "Laundry"
+msgstr "Wäscherei"
+
+#: includes/class-rpch-data.php:79
+msgid "Self storage"
+msgstr "Lagerraumvermietung"
+
+#. translators: %d: form number
+#: includes/class-rpch-forms.php:84
+#, php-format
+msgid "Form %d"
+msgstr "Formular %d"
+
+#: includes/class-rpch-rankplus.php:424
+msgid "Contact and locations"
+msgstr "Kontakt und Standorte"
+
+#: includes/class-rpch-rankplus.php:452
+msgid ""
+"These details are shared with Contact Hub. A change here also updates your "
+"main branch there, and the other way around."
+msgstr ""
+"Diese Angaben werden mit Contact Hub geteilt. Eine Änderung hier "
+"aktualisiert auch deine Hauptfiliale dort und umgekehrt."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:18
+#, php-format
+msgid "Works. Will dial %s"
+msgstr "Funktioniert. Wählt %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:20
+#, php-format
+msgid "Works. Opens %s"
+msgstr "Funktioniert. Öffnet %s"
+
+#: includes/class-rpch-strings.php:21
+msgid "Short numbers work for calls only. Enter the full number."
+msgstr ""
+"Kurznummern funktionieren nur für Anrufe. Gib die vollständige Nummer ein."
+
+#. translators: 1: service name, 2: web address
+#: includes/class-rpch-strings.php:23
+#, php-format
+msgid "This link is not from %1$s. It should start with %2$s."
+msgstr "Dieser Link gehört nicht zu %1$s. Er sollte mit %2$s beginnen."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:25
+#, php-format
+msgid "This is the %s home page. Paste the link to your own page."
+msgstr ""
+"Das ist die Startseite von %s. Füge den Link zu deiner eigenen Seite ein."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:27
+#, php-format
+msgid "This number looks too short or too long. Example: %s"
+msgstr "Diese Nummer wirkt zu kurz oder zu lang. Beispiel: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:29
+#, php-format
+msgid "This does not look right. Example: %s"
+msgstr "Das sieht nicht richtig aus. Beispiel: %s"
+
+#: includes/class-rpch-strings.php:30
+msgid "Test"
+msgstr "Testen"
+
+#: includes/class-rpch-strings.php:31
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-rpch-strings.php:32
+msgid "Name of this number"
+msgstr "Name dieser Nummer"
+
+#: includes/class-rpch-strings.php:33
+msgid "Reservations"
+msgstr "Reservierungen"
+
+#: includes/class-rpch-strings.php:34
+msgid "Add another phone"
+msgstr "Weiteres Telefon hinzufügen"
+
+#: includes/class-rpch-strings.php:35
+msgid "Button text"
+msgstr "Text des Buttons"
+
+#: includes/class-rpch-strings.php:36
+msgid "Add a service…"
+msgstr "Dienst hinzufügen…"
+
+#: includes/class-rpch-strings.php:37
+msgid "Order here"
+msgstr "Hier bestellen"
+
+#: includes/class-rpch-strings.php:38
+msgid "Opens at"
+msgstr "Öffnet um"
+
+#: includes/class-rpch-strings.php:39
+msgid "Closes at"
+msgstr "Schließt um"
+
+#: includes/class-rpch-strings.php:40
+msgid "next day"
+msgstr "am nächsten Tag"
+
+#: includes/class-rpch-strings.php:41
+msgid "Remove these hours"
+msgstr "Diese Zeiten entfernen"
+
+#. translators: %s: weekday
+#: includes/class-rpch-strings.php:43
+#, php-format
+msgid "Open on %s"
+msgstr "Geöffnet am %s"
+
+#: includes/class-rpch-strings.php:46
+msgid "Set hours"
+msgstr "Zeiten festlegen"
+
+#: includes/class-rpch-strings.php:47
+msgid "Add hours"
+msgstr "Zeiten hinzufügen"
+
+#: includes/class-rpch-strings.php:48
+msgid "24 hours"
+msgstr "24 Stunden"
+
+#: includes/class-rpch-strings.php:49
+msgid "Copy to…"
+msgstr "Kopieren nach…"
+
+#: includes/class-rpch-strings.php:50
+msgid "Use the same hours on"
+msgstr "Gleiche Zeiten verwenden am"
+
+#: includes/class-rpch-strings.php:51
+msgid "Copy hours"
+msgstr "Zeiten kopieren"
+
+#: includes/class-rpch-strings.php:52
+msgid "Hours copied."
+msgstr "Zeiten kopiert."
+
+#: includes/class-rpch-strings.php:53
+msgid ""
+"Type 7, 730 or 07:30. A closing time earlier than the opening time means the "
+"next day."
+msgstr ""
+"Gib 7, 730 oder 07:30 ein. Liegt die Schließzeit vor der Öffnungszeit, gilt "
+"der nächste Tag."
+
+#: includes/class-rpch-strings.php:54
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-rpch-strings.php:55
+msgid "Until (optional)"
+msgstr "Bis (optional)"
+
+#: includes/class-rpch-strings.php:56
+msgid "Name"
+msgstr "Name"
+
+#: includes/class-rpch-strings.php:57
+msgid "Holiday"
+msgstr "Feiertag"
+
+#: includes/class-rpch-strings.php:58
+msgid "Set as closed"
+msgstr "Als geschlossen festlegen"
+
+#: includes/class-rpch-strings.php:59
+msgid "Remove date"
+msgstr "Datum entfernen"
+
+#: includes/class-rpch-strings.php:60
+msgid "Add a date"
+msgstr "Datum hinzufügen"
+
+#: includes/class-rpch-strings.php:61
+msgid "Send a message (form)"
+msgstr "Nachricht senden (Formular)"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:63
+#, php-format
+msgid "Move %s earlier"
+msgstr "%s nach vorne verschieben"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:65
+#, php-format
+msgid "Move %s later"
+msgstr "%s nach hinten verschieben"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:67
+#, php-format
+msgid "Remove %s"
+msgstr "%s entfernen"
+
+#: includes/class-rpch-strings.php:68
+msgid "Add a main button…"
+msgstr "Haupt-Button hinzufügen…"
+
+#: includes/class-rpch-strings.php:69
+msgid "Show “Powered by Rank+” at the bottom of the panel?"
+msgstr "„Powered by Rank+“ unten im Fenster anzeigen?"
+
+#: includes/class-rpch-strings.php:70
+msgid ""
+"It is a small text link to our site. The plugin works the same either way."
+msgstr ""
+"Das ist ein kleiner Textlink zu unserer Website. Das Plugin funktioniert in "
+"beiden Fällen gleich."
+
+#: includes/class-rpch-strings.php:71
+msgid "Yes, show it"
+msgstr "Ja, anzeigen"
+
+#: includes/class-rpch-strings.php:72
+msgid "No, leave it out"
+msgstr "Nein, weglassen"
+
+#: includes/class-rpch-strings.php:73
+msgid "Floating button on computers"
+msgstr "Schwebender Button am Computer"
+
+#: includes/class-rpch-strings.php:74
+msgid "Stays in the corner of every page."
+msgstr "Bleibt in der Ecke jeder Seite."
+
+#: includes/class-rpch-strings.php:75
+msgid "Floating button on phones"
+msgstr "Schwebender Button am Handy"
+
+#: includes/class-rpch-strings.php:76
+msgid "Has its own height setting."
+msgstr "Hat eine eigene Höheneinstellung."
+
+#: includes/class-rpch-strings.php:77
+msgid "Links and menu items"
+msgstr "Links und Menüpunkte"
+
+#: includes/class-rpch-strings.php:78
+msgid ""
+"Any link to #contact-hub opens the panel, with or without the floating "
+"button."
+msgstr ""
+"Jeder Link zu #contact-hub öffnet das Fenster, mit oder ohne schwebenden "
+"Button."
+
+#: includes/class-rpch-strings.php:79
+msgid "On the page"
+msgstr "Auf der Seite"
+
+#: includes/class-rpch-strings.php:80
+msgid ""
+"A block and a shortcode show branches or hours as ordinary page content."
+msgstr ""
+"Ein Block und ein Shortcode zeigen Filialen oder Zeiten als normalen "
+"Seiteninhalt."
+
+#: includes/class-rpch-strings.php:81
+msgid "Same as the business"
+msgstr "Wie beim Unternehmen"
+
+#: includes/class-rpch-strings.php:82
+msgid "No form here"
+msgstr "Hier kein Formular"
+
+#: includes/class-rpch-strings.php:83
+msgid "No form"
+msgstr "Kein Formular"
+
+#: includes/class-rpch-strings.php:84
+msgid "Another form, by shortcode"
+msgstr "Anderes Formular per Shortcode"
+
+#: includes/class-rpch-strings.php:85
+msgid "Form"
+msgstr "Formular"
+
+#: includes/class-rpch-strings.php:86
+msgid "A form that no longer exists"
+msgstr "Ein Formular, das es nicht mehr gibt"
+
+#: includes/class-rpch-strings.php:87
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-rpch-strings.php:88
+msgid "New branch"
+msgstr "Neue Filiale"
+
+#: includes/class-rpch-strings.php:89
+msgid "None"
+msgstr "Keine"
+
+#: includes/class-rpch-strings.php:90
+msgid "A page that no longer exists"
+msgstr "Eine Seite, die es nicht mehr gibt"
+
+#: includes/class-rpch-strings.php:91
+msgid "Street and number"
+msgstr "Straße und Hausnummer"
+
+#: includes/class-rpch-strings.php:92
+msgid "City"
+msgstr "Ort"
+
+#: includes/class-rpch-strings.php:93
+msgid "Postal code"
+msgstr "Postleitzahl"
+
+#: includes/class-rpch-strings.php:94
+msgid "Your business"
+msgstr "Dein Unternehmen"
+
+#: includes/class-rpch-strings.php:96
+msgid "How to open it"
+msgstr "So wird geöffnet"
+
+#: includes/class-rpch-strings.php:97
+msgid "Done"
+msgstr "Fertig"
+
+#: includes/class-rpch-strings.php:98
+msgid "Check your business details"
+msgstr "Prüfe deine Unternehmensdaten"
+
+#: includes/class-rpch-strings.php:99
+msgid "This is your first branch. You can add more later."
+msgstr "Das ist deine erste Filiale. Weitere kannst du später hinzufügen."
+
+#: includes/class-rpch-strings.php:100
+msgid "Filled in from Rank+"
+msgstr "Aus Rank+ übernommen"
+
+#: includes/class-rpch-strings.php:101
+msgid "Filled in from WooCommerce"
+msgstr "Aus WooCommerce übernommen"
+
+#: includes/class-rpch-strings.php:102
+msgid ""
+"We copied what you already gave there. Change anything that is out of date."
+msgstr ""
+"Wir haben kopiert, was du dort schon angegeben hast. Ändere alles, was nicht "
+"mehr stimmt."
+
+#: includes/class-rpch-strings.php:103
+msgid "Business name"
+msgstr "Name des Unternehmens"
+
+#: includes/class-rpch-strings.php:104
+msgid "Country"
+msgstr "Land"
+
+#: includes/class-rpch-strings.php:105
+msgid "Choose a country"
+msgstr "Land wählen"
+
+#: includes/class-rpch-strings.php:106
+msgid "Used to read local phone numbers."
+msgstr "Damit lokale Telefonnummern richtig gelesen werden."
+
+#: includes/class-rpch-strings.php:108
+msgid "Set one day, then copy it to the others."
+msgstr "Lege einen Tag fest und kopiere ihn auf die anderen."
+
+#: includes/class-rpch-strings.php:109
+msgid "Paste your links and numbers"
+msgstr "Füge deine Links und Nummern ein"
+
+#: includes/class-rpch-strings.php:110
+msgid "Add what you have and skip the rest. Empty channels never show."
+msgstr ""
+"Trage ein, was du hast, und überspringe den Rest. Leere Kanäle werden nie "
+"angezeigt."
+
+#: includes/class-rpch-strings.php:111
+msgid "Ordering and booking"
+msgstr "Bestellen und reservieren"
+
+#: includes/class-rpch-strings.php:112
+msgid "Contact form"
+msgstr "Kontaktformular"
+
+#: includes/class-rpch-strings.php:113
+msgid "Use a form you already have. It opens inside the panel."
+msgstr "Verwende ein Formular, das du schon hast. Es öffnet sich im Fenster."
+
+#: includes/class-rpch-strings.php:114
+msgid "Main buttons"
+msgstr "Haupt-Buttons"
+
+#: includes/class-rpch-strings.php:115
+msgid "Up to four, shown first in this order."
+msgstr "Bis zu vier, zuerst angezeigt und in dieser Reihenfolge."
+
+#: includes/class-rpch-strings.php:116
+msgid "Choose how visitors open it"
+msgstr "Wähle, wie Besucher es öffnen"
+
+#: includes/class-rpch-strings.php:117
+msgid "Turn on as many as you like."
+msgstr "Aktiviere so viele, wie du möchtest."
+
+#: includes/class-rpch-strings.php:118
+msgid "One more choice"
+msgstr "Noch eine Entscheidung"
+
+#: includes/class-rpch-strings.php:119
+msgid "Your contact hub is ready"
+msgstr "Dein Contact Hub ist fertig"
+
+#: includes/class-rpch-strings.php:120
+msgid "It is on your site now. Here is what you can do next."
+msgstr "Er ist jetzt auf deiner Website. Das kannst du als Nächstes tun."
+
+#: includes/class-rpch-strings.php:121
+msgid "Add it to your menu"
+msgstr "Zum Menü hinzufügen"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:123
+#, php-format
+msgid "In Appearance, Menus, add a custom link with this address: %s"
+msgstr ""
+"Füge unter Design, Menüs einen individuellen Link mit dieser Adresse hinzu: "
+"%s"
+
+#: includes/class-rpch-strings.php:124
+msgid "Create a Locations page"
+msgstr "Eine Standortseite erstellen"
+
+#: includes/class-rpch-strings.php:125
+msgid ""
+"A page with every branch, its address and hours. A visible page is clearer "
+"for search engines than a closed panel. We save it as a draft for you to "
+"check."
+msgstr ""
+"Eine Seite mit jeder Filiale, ihrer Adresse und ihren Zeiten. Eine sichtbare "
+"Seite ist für Suchmaschinen klarer als ein geschlossenes Fenster. Wir "
+"speichern sie als Entwurf, damit du sie prüfen kannst."
+
+#: includes/class-rpch-strings.php:126
+msgid "Add your other branches"
+msgstr "Weitere Filialen hinzufügen"
+
+#: includes/class-rpch-strings.php:127
+msgid "Duplicate the first one and change what is different."
+msgstr "Dupliziere die erste und ändere, was anders ist."
+
+#: includes/class-rpch-strings.php:128
+msgid "Open branches"
+msgstr "Filialen öffnen"
+
+#: includes/class-rpch-strings.php:130
+msgid "Finish and show it on the site"
+msgstr "Fertigstellen und auf der Website anzeigen"
+
+#: includes/class-rpch-strings.php:131
+msgid "Continue"
+msgstr "Weiter"
+
+#: includes/class-rpch-strings.php:132
+msgid "See it on your site"
+msgstr "Auf deiner Website ansehen"
+
+#: includes/class-rpch-strings.php:134
+msgid "The order here is the order visitors see."
+msgstr "Besucher sehen die Filialen in dieser Reihenfolge."
+
+#: includes/class-rpch-strings.php:135
+msgid "Add branch"
+msgstr "Filiale hinzufügen"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:137
+#, php-format
+msgid "Move %s up"
+msgstr "%s nach oben verschieben"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:139
+#, php-format
+msgid "Move %s down"
+msgstr "%s nach unten verschieben"
+
+#: includes/class-rpch-strings.php:140
+msgid "Main"
+msgstr "Hauptfiliale"
+
+#: includes/class-rpch-strings.php:141
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+#: includes/class-rpch-strings.php:142
+msgid "No address yet"
+msgstr "Noch keine Adresse"
+
+#: includes/class-rpch-strings.php:143
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: includes/class-rpch-strings.php:144
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+#: includes/class-rpch-strings.php:146
+msgid "Hide"
+msgstr "Ausblenden"
+
+#: includes/class-rpch-strings.php:147
+msgid "Shared by all branches."
+msgstr "Gilt für alle Filialen."
+
+#: includes/class-rpch-strings.php:148
+msgid "Move your settings"
+msgstr "Einstellungen übertragen"
+
+#: includes/class-rpch-strings.php:149
+msgid "Take everything to another site, or keep a copy."
+msgstr "Nimm alles auf eine andere Website mit oder behalte eine Kopie."
+
+#: includes/class-rpch-strings.php:150
+msgid "Export settings"
+msgstr "Einstellungen exportieren"
+
+#: includes/class-rpch-strings.php:151
+msgid "Import settings"
+msgstr "Einstellungen importieren"
+
+#: includes/class-rpch-strings.php:153
+msgid "Paste a link or a number. We check it as you type."
+msgstr ""
+"Füge einen Link oder eine Nummer ein. Wir prüfen sie während der Eingabe."
+
+#: includes/class-rpch-strings.php:154
+msgid ""
+"Up to four large buttons at the top. While you are closed, WhatsApp or the "
+"form moves ahead of the phone."
+msgstr ""
+"Bis zu vier große Buttons oben. Wenn geschlossen ist, rückt WhatsApp oder "
+"das Formular vor das Telefon."
+
+#: includes/class-rpch-strings.php:155
+msgid "Talk to you"
+msgstr "Mit dir sprechen"
+
+#: includes/class-rpch-strings.php:156
+msgid "WhatsApp message to start with"
+msgstr "Erste WhatsApp-Nachricht"
+
+#: includes/class-rpch-strings.php:157
+msgid "Visitors can change it before sending."
+msgstr "Besucher können sie vor dem Senden ändern."
+
+#: includes/class-rpch-strings.php:159
+msgid "Built from the branch address. Nothing to paste."
+msgstr "Wird aus der Adresse der Filiale erstellt. Du musst nichts einfügen."
+
+#: includes/class-rpch-strings.php:161
+msgid "Other official profiles"
+msgstr "Weitere offizielle Profile"
+
+#: includes/class-rpch-strings.php:162
+msgid ""
+"One address per line. Visitors do not see these; they tell search engines "
+"that the profiles are yours."
+msgstr ""
+"Eine Adresse pro Zeile. Besucher sehen sie nicht; sie sagen Suchmaschinen, "
+"dass die Profile dir gehören."
+
+#: includes/class-rpch-strings.php:163
+msgid "Its form plugin is not active."
+msgstr "Das zugehörige Formular-Plugin ist nicht aktiv."
+
+#: includes/class-rpch-strings.php:164
+msgid "The form was deleted or is not published."
+msgstr "Das Formular wurde gelöscht oder ist nicht veröffentlicht."
+
+#: includes/class-rpch-strings.php:165
+msgid "No active plugin answers to its shortcode."
+msgstr "Kein aktives Plugin reagiert auf den Shortcode."
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:167
+#, php-format
+msgid "%s has no working form"
+msgstr "%s hat kein funktionierendes Formular"
+
+#: includes/class-rpch-strings.php:168
+msgid "The default form does not work"
+msgstr "Das Standardformular funktioniert nicht"
+
+#: includes/class-rpch-strings.php:169
+msgid "Visitors do not see a form there until you choose another."
+msgstr "Besucher sehen dort kein Formular, bis du ein anderes wählst."
+
+#: includes/class-rpch-strings.php:170
+msgid "Choose a form"
+msgstr "Formular wählen"
+
+#: includes/class-rpch-strings.php:172
+msgid ""
+"Use a form you already have. It opens inside the panel and keeps its own "
+"validation, spam protection and messages."
+msgstr ""
+"Verwende ein Formular, das du schon hast. Es öffnet sich im Fenster und "
+"behält seine eigene Prüfung, seinen Spamschutz und seine Meldungen."
+
+#: includes/class-rpch-strings.php:173
+msgid "Default form"
+msgstr "Standardformular"
+
+#: includes/class-rpch-strings.php:174
+msgid "Used by every branch that does not have its own."
+msgstr "Gilt für jede Filiale ohne eigenes Formular."
+
+#: includes/class-rpch-strings.php:175
+msgid "Form plugins on this site"
+msgstr "Formular-Plugins auf dieser Website"
+
+#: includes/class-rpch-strings.php:176
+msgid "1 form"
+msgstr "1 Formular"
+
+#. translators: %s: number of forms
+#: includes/class-rpch-strings.php:178
+#, php-format
+msgid "%s forms"
+msgstr "%s Formulare"
+
+#: includes/class-rpch-strings.php:179
+msgid "No form plugin found"
+msgstr "Kein Formular-Plugin gefunden"
+
+#: includes/class-rpch-strings.php:180
+msgid "Install any of the plugins below, or use a shortcode."
+msgstr "Installiere eines der Plugins unten oder verwende einen Shortcode."
+
+#. translators: %s: list of form plugins
+#: includes/class-rpch-strings.php:182
+#, php-format
+msgid "Supported: %s"
+msgstr "Unterstützt: %s"
+
+#: includes/class-rpch-strings.php:183
+msgid ""
+"A form plugin loads its own files on every page where the panel is, as it "
+"does on a page with its form."
+msgstr ""
+"Ein Formular-Plugin lädt seine Dateien auf jeder Seite mit dem Fenster, so "
+"wie auf einer Seite mit seinem Formular."
+
+#: includes/class-rpch-strings.php:184
+msgid "Using an Elementor form"
+msgstr "Ein Elementor-Formular verwenden"
+
+#: includes/class-rpch-strings.php:185
+msgid ""
+"The Form widget is part of Elementor Pro. Save a section that holds your "
+"form as a template, and it will appear in the list above."
+msgstr ""
+"Das Formular-Widget gehört zu Elementor Pro. Speichere einen Abschnitt mit "
+"deinem Formular als Template, dann erscheint er in der Liste oben."
+
+#: includes/class-rpch-strings.php:186
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the left of this site."
+msgstr ""
+"Automatisch bleibt er gegenüber dem Button für Barrierefreiheit, der auf "
+"dieser Website links ist."
+
+#: includes/class-rpch-strings.php:187
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the right of this site."
+msgstr ""
+"Automatisch bleibt er gegenüber dem Button für Barrierefreiheit, der auf "
+"dieser Website rechts ist."
+
+#: includes/class-rpch-strings.php:188
+msgid "Automatic puts it on the right."
+msgstr "Automatisch heißt rechts."
+
+#: includes/class-rpch-strings.php:189
+msgid "White text reads well on this color."
+msgstr "Weißer Text ist auf dieser Farbe gut lesbar."
+
+#: includes/class-rpch-strings.php:190
+msgid "This color is light, so we use dark text on it."
+msgstr "Diese Farbe ist hell, deshalb verwenden wir darauf dunklen Text."
+
+#: includes/class-rpch-strings.php:191
+msgid "Links on white use a darker shade of it."
+msgstr "Links auf Weiß verwenden einen dunkleren Ton davon."
+
+#: includes/class-rpch-strings.php:193
+msgid "The panel uses your site’s own font."
+msgstr "Das Fenster verwendet die Schrift deiner Website."
+
+#: includes/class-rpch-strings.php:194
+msgid "Color"
+msgstr "Farbe"
+
+#: includes/class-rpch-strings.php:195
+msgid "Your own color"
+msgstr "Eigene Farbe"
+
+#: includes/class-rpch-strings.php:196
+msgid "Floating button"
+msgstr "Schwebender Button"
+
+#: includes/class-rpch-strings.php:197
+msgid "Shape"
+msgstr "Form"
+
+#: includes/class-rpch-strings.php:198
+msgid "With text"
+msgstr "Mit Text"
+
+#: includes/class-rpch-strings.php:199
+msgid "Circle"
+msgstr "Kreis"
+
+#: includes/class-rpch-strings.php:200
+msgid "Square"
+msgstr "Quadrat"
+
+#: includes/class-rpch-strings.php:201
+msgid "Icon"
+msgstr "Symbol"
+
+#: includes/class-rpch-strings.php:202
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/class-rpch-strings.php:204
+msgid "Pin"
+msgstr "Stecknadel"
+
+#: includes/class-rpch-strings.php:206
+msgid "Text"
+msgstr "Text"
+
+#: includes/class-rpch-strings.php:208
+msgid "Without text the button is a circle."
+msgstr "Ohne Text ist der Button ein Kreis."
+
+#: includes/class-rpch-strings.php:209
+msgid "Read aloud by screen readers in this shape."
+msgstr "Wird in dieser Form von Screenreadern vorgelesen."
+
+#: includes/class-rpch-strings.php:210
+msgid "Size"
+msgstr "Größe"
+
+#: includes/class-rpch-strings.php:211
+msgid "Small"
+msgstr "Klein"
+
+#: includes/class-rpch-strings.php:212
+msgid "Medium"
+msgstr "Mittel"
+
+#: includes/class-rpch-strings.php:213
+msgid "Large"
+msgstr "Groß"
+
+#: includes/class-rpch-strings.php:214
+msgid "Side"
+msgstr "Seite"
+
+#: includes/class-rpch-strings.php:215
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: includes/class-rpch-strings.php:216
+msgid "Left"
+msgstr "Links"
+
+#: includes/class-rpch-strings.php:217
+msgid "Right"
+msgstr "Rechts"
+
+#: includes/class-rpch-strings.php:218
+msgid "Distance from the bottom, computers"
+msgstr "Abstand von unten, Computer"
+
+#: includes/class-rpch-strings.php:219
+msgid "Distance from the bottom, phones"
+msgstr "Abstand von unten, Handys"
+
+#: includes/class-rpch-strings.php:220
+msgid "Light or dark"
+msgstr "Hell oder dunkel"
+
+#: includes/class-rpch-strings.php:221
+msgid "Automatic follows each visitor’s device."
+msgstr "Automatisch richtet sich nach dem Gerät jedes Besuchers."
+
+#: includes/class-rpch-strings.php:222
+msgid "Light"
+msgstr "Hell"
+
+#: includes/class-rpch-strings.php:223
+msgid "Dark"
+msgstr "Dunkel"
+
+#: includes/class-rpch-strings.php:224
+msgid "Credit"
+msgstr "Hinweis auf uns"
+
+#: includes/class-rpch-strings.php:225
+msgid "The whole panel"
+msgstr "Das ganze Fenster"
+
+#: includes/class-rpch-strings.php:226
+msgid "The contact form"
+msgstr "Das Kontaktformular"
+
+#: includes/class-rpch-strings.php:227
+msgid "The list of branches"
+msgstr "Die Liste der Filialen"
+
+#: includes/class-rpch-strings.php:229
+msgid "Use one or all of them. Each works on its own."
+msgstr "Verwende einen oder alle. Jeder funktioniert für sich."
+
+#: includes/class-rpch-strings.php:230
+msgid "Links you can use anywhere"
+msgstr "Links für jede Stelle"
+
+#: includes/class-rpch-strings.php:231
+msgid ""
+"Put one of these in a menu, a button or an image. Add it to the end of a "
+"page address for ads, emails and QR codes."
+msgstr ""
+"Setze einen davon in ein Menü, einen Button oder ein Bild. Hänge ihn für "
+"Anzeigen, E-Mails und QR-Codes an eine Seitenadresse an."
+
+#: includes/class-rpch-strings.php:232
+msgid "Straight to one branch"
+msgstr "Direkt zu einer Filiale"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:234
+#, php-format
+msgid ""
+"Add -hours, -order, -navigate or -form to open that part, for example %s"
+msgstr ""
+"Hänge -hours, -order, -navigate oder -form an, um diesen Teil zu öffnen, zum "
+"Beispiel %s"
+
+#: includes/class-rpch-strings.php:235
+msgid "Where to put a link"
+msgstr "Wohin mit dem Link"
+
+#: includes/class-rpch-strings.php:236
+msgid "WordPress menu"
+msgstr "WordPress-Menü"
+
+#: includes/class-rpch-strings.php:237
+msgid "Appearance, Menus, Custom Links. Paste the link as the URL."
+msgstr "Design, Menüs, Individuelle Links. Füge den Link als URL ein."
+
+#: includes/class-rpch-strings.php:238
+msgid "Block editor button"
+msgstr "Button im Blockeditor"
+
+#: includes/class-rpch-strings.php:239
+msgid "Select the button, choose Link and paste."
+msgstr "Wähle den Button aus, dann „Link“, und füge ihn ein."
+
+#: includes/class-rpch-strings.php:240
+msgid "Select the button or image and paste it in the Link field."
+msgstr "Wähle den Button oder das Bild aus und füge ihn in das Link-Feld ein."
+
+#: includes/class-rpch-strings.php:241
+msgid "Show it on a page"
+msgstr "Auf einer Seite anzeigen"
+
+#: includes/class-rpch-strings.php:242
+msgid ""
+"In the block editor, search for “Contact Hub”. Elsewhere, use a shortcode."
+msgstr ""
+"Suche im Blockeditor nach „Contact Hub“. Sonst verwende einen Shortcode."
+
+#: includes/class-rpch-strings.php:243
+msgid "All branches with hours"
+msgstr "Alle Filialen mit Zeiten"
+
+#: includes/class-rpch-strings.php:244
+msgid "Hours of one branch"
+msgstr "Zeiten einer Filiale"
+
+#: includes/class-rpch-strings.php:246
+msgid "Pages with the floating button"
+msgstr "Seiten mit dem schwebenden Button"
+
+#: includes/class-rpch-strings.php:247
+msgid "Links keep working on every page."
+msgstr "Links funktionieren weiterhin auf jeder Seite."
+
+#: includes/class-rpch-strings.php:248
+msgid "All pages"
+msgstr "Alle Seiten"
+
+#: includes/class-rpch-strings.php:249
+msgid "Only on some"
+msgstr "Nur auf einigen"
+
+#: includes/class-rpch-strings.php:250
+msgid "All except some"
+msgstr "Alle außer einigen"
+
+#: includes/class-rpch-strings.php:251
+msgid "Add a page…"
+msgstr "Seite hinzufügen…"
+
+#: includes/class-rpch-strings.php:252
+msgid "Copy"
+msgstr "Kopieren"
+
+#: includes/class-rpch-strings.php:253
+msgid "Draft created. Open it"
+msgstr "Entwurf erstellt. Öffnen"
+
+#: includes/class-rpch-strings.php:254
+msgid "The draft is saved under Pages."
+msgstr "Der Entwurf liegt unter Seiten."
+
+#: includes/class-rpch-strings.php:255
+msgid "Logo"
+msgstr "Logo"
+
+#: includes/class-rpch-strings.php:256
+msgid "Choose an image"
+msgstr "Bild wählen"
+
+#: includes/class-rpch-strings.php:257
+msgid ""
+"Google asks for an address, so this branch is left out of the structured "
+"data until you add one."
+msgstr ""
+"Google verlangt eine Adresse. Deshalb fehlt diese Filiale in den "
+"strukturierten Daten, bis du eine angibst."
+
+#: includes/class-rpch-strings.php:258
+msgid "Included"
+msgstr "Enthalten"
+
+#: includes/class-rpch-strings.php:259
+msgid "name"
+msgstr "Name"
+
+#: includes/class-rpch-strings.php:260
+msgid "address"
+msgstr "Adresse"
+
+#: includes/class-rpch-strings.php:261
+msgid "phone"
+msgstr "Telefon"
+
+#: includes/class-rpch-strings.php:262
+msgid "email"
+msgstr "E-Mail"
+
+#: includes/class-rpch-strings.php:263
+msgid "map location"
+msgstr "Ort auf der Karte"
+
+#: includes/class-rpch-strings.php:264
+msgid "opening hours"
+msgstr "Öffnungszeiten"
+
+#: includes/class-rpch-strings.php:265
+msgid "special dates"
+msgstr "besondere Tage"
+
+#: includes/class-rpch-strings.php:267
+msgid "Delete branch"
+msgstr "Filiale löschen"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:269
+#, php-format
+msgid "Delete %s? This cannot be undone after you save."
+msgstr "%s löschen? Nach dem Speichern lässt sich das nicht rückgängig machen."
+
+#: includes/class-rpch-strings.php:270
+msgid "These details are shared with Rank+"
+msgstr "Diese Angaben werden mit Rank+ geteilt"
+
+#: includes/class-rpch-strings.php:271
+msgid ""
+"This is your main branch. If you change its phone, email or address here or "
+"in Rank+ under AI agents, both are updated."
+msgstr ""
+"Das ist deine Hauptfiliale. Wenn du Telefon, E-Mail oder Adresse hier oder "
+"in Rank+ unter KI-Agenten änderst, wird beides aktualisiert."
+
+#: includes/class-rpch-strings.php:272
+msgid "Details"
+msgstr "Angaben"
+
+#: includes/class-rpch-strings.php:273
+msgid "Branch name"
+msgstr "Name der Filiale"
+
+#: includes/class-rpch-strings.php:274
+msgid "Name in links"
+msgstr "Name in Links"
+
+#: includes/class-rpch-strings.php:275
+msgid "Region or state"
+msgstr "Region oder Bundesland"
+
+#: includes/class-rpch-strings.php:276
+msgid "Latitude"
+msgstr "Breitengrad"
+
+#: includes/class-rpch-strings.php:277
+msgid ""
+"In Google Maps, right-click the place, copy both numbers and paste them here."
+msgstr ""
+"Klicke in Google Maps mit der rechten Maustaste auf den Ort, kopiere beide "
+"Zahlen und füge sie hier ein."
+
+#: includes/class-rpch-strings.php:278
+msgid "Longitude"
+msgstr "Längengrad"
+
+#: includes/class-rpch-strings.php:279
+msgid "Used for directions and “Nearest to me”."
+msgstr "Für Route und „In meiner Nähe“."
+
+#: includes/class-rpch-strings.php:280
+msgid "Time zone"
+msgstr "Zeitzone"
+
+#: includes/class-rpch-strings.php:281
+msgid "“Open now” follows this clock, not the visitor’s."
+msgstr ""
+"„Jetzt geöffnet“ richtet sich nach dieser Uhr, nicht nach der des Besuchers."
+
+#: includes/class-rpch-strings.php:282
+msgid "Main branch"
+msgstr "Hauptfiliale"
+
+#: includes/class-rpch-strings.php:283
+msgid "Make this the main branch"
+msgstr "Als Hauptfiliale festlegen"
+
+#: includes/class-rpch-strings.php:285
+msgid "Leave empty to use the message of the business."
+msgstr "Leer lassen, um die Nachricht des Unternehmens zu verwenden."
+
+#: includes/class-rpch-strings.php:286
+msgid "Holidays and special dates"
+msgstr "Feiertage und besondere Tage"
+
+#: includes/class-rpch-strings.php:287
+msgid "These replace the weekly hours on that date."
+msgstr "Sie ersetzen an diesem Datum die Wochenzeiten."
+
+#: includes/class-rpch-strings.php:288
+msgid "Good to know"
+msgstr "Gut zu wissen"
+
+#: includes/class-rpch-strings.php:289
+msgid "Parking, entrance, kosher certificate and so on."
+msgstr "Parken, Eingang, Koscher-Zertifikat und so weiter."
+
+#: includes/class-rpch-strings.php:290
+msgid "Note"
+msgstr "Hinweis"
+
+#: includes/class-rpch-strings.php:291
+msgid "Parking"
+msgstr "Parken"
+
+#: includes/class-rpch-strings.php:292
+msgid "Entrance"
+msgstr "Eingang"
+
+#: includes/class-rpch-strings.php:293
+msgid "Check mark"
+msgstr "Häkchen"
+
+#: includes/class-rpch-strings.php:294
+msgid "Add a note"
+msgstr "Hinweis hinzufügen"
+
+#: includes/class-rpch-strings.php:295
+msgid "Form and page"
+msgstr "Formular und Seite"
+
+#: includes/class-rpch-strings.php:296
+msgid "This branch’s page"
+msgstr "Seite dieser Filiale"
+
+#: includes/class-rpch-strings.php:297
+msgid "Optional."
+msgstr "Optional."
+
+#: includes/class-rpch-strings.php:298
+msgid "What search engines and assistants can read"
+msgstr "Was Suchmaschinen und Assistenten lesen können"
+
+#: includes/class-rpch-strings.php:299
+msgid "The same details visitors see, in a form that is clear to machines too."
+msgstr ""
+"Dieselben Angaben, die Besucher sehen, in einer Form, die auch für Maschinen "
+"klar ist."
+
+#: includes/class-rpch-strings.php:300
+msgid "Kind of business"
+msgstr "Art des Unternehmens"
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:302
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (Kopie)"
+
+#: includes/class-rpch-strings.php:303
+msgid "Saved. The changes are on your site."
+msgstr "Gespeichert. Die Änderungen sind auf deiner Website."
+
+#: includes/class-rpch-strings.php:304
+msgid "That did not work. Check your connection and try again."
+msgstr ""
+"Das hat nicht geklappt. Prüfe deine Verbindung und versuche es noch einmal."
+
+#: includes/class-rpch-strings.php:305
+msgid "This is not a Contact Hub settings file."
+msgstr "Das ist keine Einstellungsdatei von Contact Hub."
+
+#: includes/class-rpch-strings.php:306
+msgid "Replace the current settings with this file?"
+msgstr "Die aktuellen Einstellungen durch diese Datei ersetzen?"
+
+#. translators: %s: list of branch names
+#: includes/class-rpch-strings.php:308
+#, php-format
+msgid "Branches in the file: %s."
+msgstr "Filialen in der Datei: %s."
+
+#: includes/class-rpch-strings.php:309
+msgid "Shortcodes in the file"
+msgstr "Shortcodes in der Datei"
+
+#: includes/class-rpch-strings.php:310
+msgid "Go on only if you know them."
+msgstr "Fahre nur fort, wenn du sie kennst."
+
+#: includes/class-rpch-strings.php:311
+msgid "It comes from another site, so choose the logo, forms and pages again."
+msgstr ""
+"Sie stammt von einer anderen Website. Wähle Logo, Formulare und Seiten "
+"deshalb neu aus."
+
+#: includes/class-rpch-strings.php:312
+msgid "Nothing changes on your site until you press Save."
+msgstr "Auf deiner Website ändert sich nichts, bis du auf Speichern klickst."
+
+#: includes/class-rpch-strings.php:313
+msgid "Replace"
+msgstr "Ersetzen"
+
+#: includes/class-rpch-strings.php:314
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:316
+#, php-format
+msgid "Copied: %s"
+msgstr "Kopiert: %s"
+
+#: includes/class-rpch-strings.php:317
+msgid "Preview"
+msgstr "Vorschau"
+
+#: includes/class-rpch-strings.php:318
+msgid "Saving…"
+msgstr "Wird gespeichert…"
+
+#: includes/class-rpch-strings.php:319
+msgid "Changes not saved yet"
+msgstr "Änderungen noch nicht gespeichert"
+
+#: includes/class-rpch-strings.php:320
+msgid "Everything is saved"
+msgstr "Alles ist gespeichert"
+
+#: includes/class-rpch-strings.php:321
+msgid "Save"
+msgstr "Speichern"
+
+#: includes/class-rpch-strings.php:323
+msgid "Device"
+msgstr "Gerät"
+
+#: includes/class-rpch-strings.php:324
+msgid "Computer"
+msgstr "Computer"
+
+#: includes/class-rpch-strings.php:326
+msgid "From the makers of Rank+"
+msgstr "Von den Machern von Rank+"
+
+#: includes/class-rpch-strings.php:327
+msgid ""
+"This free plugin is built by the team behind Rank+, the smart organic SEO "
+"platform: site audits, content and ongoing optimization, all from one "
+"dashboard."
+msgstr ""
+"Dieses kostenlose Plugin stammt vom Team hinter Rank+, der smarten Plattform "
+"für organisches SEO: Website-Audits, Inhalte und laufende Optimierung, alles "
+"über ein Dashboard."
+
+#: includes/class-rpch-strings.php:328
+msgid "Discover Rank+"
+msgstr "Rank+ entdecken"
+
+#: includes/class-rpch-strings.php:332
+msgid "Your form opens here."
+msgstr "Dein Formular öffnet sich hier."

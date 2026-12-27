@@ -1,0 +1,1886 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact+ - Contact Hub By Rank+ 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.rankplus.io/en/contact/\n"
+"POT-Creation-Date: 2026-12-25 14:48+0200\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: contactplus-hub-by-rankplus\n"
+
+#: includes/class-rpch-about.php:44 includes/class-rpch-strings.php:329
+msgid "Support"
+msgstr "الدعم"
+
+#: includes/class-rpch-about.php:45
+msgid "Rate this plugin"
+msgstr "قيّم هذه الإضافة"
+
+#: includes/class-rpch-about.php:53 includes/class-rpch-strings.php:331
+msgid "(opens in a new tab)"
+msgstr "(يفتح في علامة تبويب جديدة)"
+
+#: includes/class-rpch-about.php:82
+msgid "Is Contact+ working well for you?"
+msgstr "هل تعمل إضافة Contact+ جيدًا لديك؟"
+
+#: includes/class-rpch-about.php:83
+msgid ""
+"A short review on WordPress.org helps other site owners find it. It takes "
+"about a minute."
+msgstr ""
+"تقييم قصير على WordPress.org يساعد أصحاب المواقع الآخرين في العثور عليها. "
+"يستغرق الأمر دقيقة تقريبًا."
+
+#: includes/class-rpch-about.php:84 includes/class-rpch-strings.php:330
+msgid "Rate on WordPress.org"
+msgstr "قيّمها على WordPress.org"
+
+#: includes/class-rpch-about.php:85
+msgid "Maybe later"
+msgstr "ربما لاحقًا"
+
+#: includes/class-rpch-about.php:85
+msgid "I already did"
+msgstr "قيّمتها بالفعل"
+
+#: includes/class-rpch-about.php:85
+msgid "Don’t ask again"
+msgstr "لا تسألني مرة أخرى"
+
+#: includes/class-rpch-about.php:94 includes/class-rpch-admin.php:188
+msgid "You are not allowed to change these settings."
+msgstr "ليست لديك صلاحية لتغيير هذه الإعدادات."
+
+#: includes/class-rpch-admin.php:37
+msgid ""
+"The plugin sends nothing to its makers and sets no cookies. What your "
+"contact form collects is described by your form plugin."
+msgstr ""
+"لا ترسل الإضافة أي شيء إلى مطوّريها ولا تحفظ ملفات تعريف الارتباط. ما يجمعه "
+"نموذج الاتصال موضّح لدى إضافة النماذج التي تستخدمها."
+
+#: includes/class-rpch-admin.php:39
+msgid ""
+"When you choose a branch in the contact panel, your browser keeps that "
+"choice, so the panel opens on the same branch next time. The choice is not "
+"sent to us, and you can remove it by clearing the data of this site in your "
+"browser."
+msgstr ""
+"عند اختيار فرع في لوحة الاتصال، يحتفظ متصفحك بهذا الاختيار لتُفتح اللوحة على "
+"الفرع نفسه في المرة القادمة. لا يُرسل الاختيار إلينا، ويمكنك إزالته بمسح "
+"بيانات هذا الموقع في متصفحك."
+
+#: includes/class-rpch-admin.php:40
+msgid ""
+"We ask for your location only when you press “Nearest to me”. The distance "
+"to our branches is worked out in your browser. Your location is not sent to "
+"us and not saved."
+msgstr ""
+"نطلب مكانك فقط عند الضغط على “الأقرب إليّ”. تُحسب المسافة إلى فروعنا داخل "
+"متصفحك. لا يُرسل مكانك إلينا ولا يُحفظ."
+
+#: includes/class-rpch-admin.php:41
+msgid ""
+"The contact panel has links to other services, such as chat, maps, ordering "
+"and social networks. A service receives information about you only when you "
+"press its link, and then its own privacy policy applies."
+msgstr ""
+"تحتوي لوحة الاتصال على روابط لخدمات أخرى، مثل الدردشة والخرائط والطلب "
+"والشبكات الاجتماعية. لا تتلقى الخدمة معلومات عنك إلا عند الضغط على رابطها، "
+"وعندها تسري سياسة الخصوصية الخاصة بها."
+
+#: includes/class-rpch-admin.php:45 includes/class-rpch-admin.php:65
+#: includes/class-rpch-admin.php:97 includes/class-rpch-block.php:48
+msgid "Contact Hub"
+msgstr "Contact Hub"
+
+#: includes/class-rpch-admin.php:54 includes/class-rpch-config.php:181
+#: includes/class-rpch-strings.php:133
+msgid "Branches"
+msgstr "الفروع"
+
+#: includes/class-rpch-admin.php:55 includes/class-rpch-strings.php:95
+msgid "Channels"
+msgstr "القنوات"
+
+#: includes/class-rpch-admin.php:56 includes/class-rpch-strings.php:171
+msgid "Forms"
+msgstr "النماذج"
+
+#: includes/class-rpch-admin.php:57 includes/class-rpch-strings.php:192
+msgid "Design"
+msgstr "التصميم"
+
+#: includes/class-rpch-admin.php:58 includes/class-rpch-strings.php:228
+msgid "Ways to open"
+msgstr "طرق الفتح"
+
+#: includes/class-rpch-admin.php:68
+msgid "A form does not work"
+msgstr "يوجد نموذج لا يعمل"
+
+#: includes/class-rpch-admin.php:80
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-rpch-admin.php:99
+msgid "These screens need JavaScript."
+msgstr "تحتاج هذه الشاشات إلى JavaScript."
+
+#. translators: %d: page number
+#: includes/class-rpch-admin.php:148
+#, php-format
+msgid "Page %d"
+msgstr "صفحة %d"
+
+#: includes/class-rpch-admin.php:198
+msgid "The settings did not arrive complete. Try again."
+msgstr "لم تصل الإعدادات كاملة. حاول مرة أخرى."
+
+#: includes/class-rpch-admin.php:215
+msgid ""
+"These settings were changed somewhere else in the meantime. Reload this page "
+"and make your change again."
+msgstr ""
+"تغيّرت هذه الإعدادات في مكان آخر في هذه الأثناء. أعد تحميل الصفحة ثم أجرِ "
+"التغيير مرة أخرى."
+
+#: includes/class-rpch-admin.php:259
+msgid "You are not allowed to create pages."
+msgstr "ليست لديك صلاحية لإنشاء صفحات."
+
+#: includes/class-rpch-admin.php:263
+msgid "Locations"
+msgstr "فروعنا"
+
+#: includes/class-rpch-admin.php:285 includes/class-rpch-strings.php:322
+msgid "Live preview"
+msgstr "معاينة مباشرة"
+
+#: includes/class-rpch-block.php:49
+msgid "Branches, opening hours and ways to get in touch."
+msgstr "الفروع وساعات العمل وطرق التواصل."
+
+#: includes/class-rpch-block.php:50 includes/class-rpch-strings.php:145
+msgid "Show"
+msgstr "العرض"
+
+#: includes/class-rpch-block.php:51 includes/class-rpch-strings.php:152
+msgid "Branch"
+msgstr "الفرع"
+
+#: includes/class-rpch-block.php:52 includes/class-rpch-strings.php:266
+msgid "All branches"
+msgstr "كل الفروع"
+
+#: includes/class-rpch-block.php:53
+msgid "Visitors see your saved Contact Hub details here."
+msgstr "يرى الزوار هنا التفاصيل المحفوظة في Contact Hub."
+
+#: includes/class-rpch-block.php:62
+msgid "Branches with hours and links"
+msgstr "الفروع مع الساعات والروابط"
+
+#: includes/class-rpch-block.php:63 includes/class-rpch-block.php:209
+#: includes/class-rpch-config.php:202 includes/class-rpch-rankplus.php:411
+#: includes/class-rpch-strings.php:107
+msgid "Opening hours"
+msgstr "ساعات العمل"
+
+#: includes/class-rpch-block.php:64
+msgid "Ordering links"
+msgstr "روابط الطلب"
+
+#: includes/class-rpch-block.php:65
+msgid "Addresses and directions"
+msgstr "العناوين والاتجاهات"
+
+#: includes/class-rpch-block.php:66 includes/class-rpch-strings.php:160
+msgid "Social profiles"
+msgstr "حسابات التواصل الاجتماعي"
+
+#: includes/class-rpch-block.php:67 includes/class-rpch-strings.php:245
+msgid "A button that opens the panel"
+msgstr "زر يفتح اللوحة"
+
+#: includes/class-rpch-block.php:113 includes/class-rpch-rankplus.php:370
+#: includes/class-rpch-strings.php:207
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#: includes/class-rpch-block.php:183
+msgid "All contact options"
+msgstr "كل طرق التواصل"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-config.php:152
+#: includes/class-rpch-config.php:155 includes/class-rpch-rankplus.php:404
+#: includes/class-rpch-strings.php:203
+msgid "Phone"
+msgstr "الهاتف"
+
+#: includes/class-rpch-channels.php:22
+msgid "Call"
+msgstr "اتصال"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-channels.php:23
+#: includes/class-rpch-channels.php:25
+msgctxt "example phone number"
+msgid "(212) 555-0142"
+msgstr "+1 212-555-0142"
+
+#: includes/class-rpch-channels.php:24 includes/class-rpch-rankplus.php:409
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-rpch-channels.php:25
+msgid "Text message"
+msgstr "رسالة نصية"
+
+#: includes/class-rpch-channels.php:36
+msgctxt "food delivery service"
+msgid "10bis"
+msgstr "10bis"
+
+#: includes/class-rpch-channels.php:37
+msgctxt "restaurant ordering service"
+msgid "Tabit"
+msgstr "Tabit"
+
+#: includes/class-rpch-channels.php:38
+msgctxt "table booking service"
+msgid "Ontopo"
+msgstr "Ontopo"
+
+#: includes/class-rpch-channels.php:39 includes/class-rpch-channels.php:48
+msgid "Your own link"
+msgstr "رابط خاص بك"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:199
+msgid "Order online"
+msgstr "الطلب عبر الإنترنت"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:201
+msgid "Book a table"
+msgstr "حجز طاولة"
+
+#: includes/class-rpch-config.php:110 includes/class-rpch-strings.php:158
+msgid "Directions"
+msgstr "الاتجاهات"
+
+#: includes/class-rpch-config.php:172
+msgid "Contact options"
+msgstr "طرق التواصل"
+
+#: includes/class-rpch-config.php:173 includes/class-rpch-strings.php:325
+msgid "Close"
+msgstr "إغلاق"
+
+#: includes/class-rpch-config.php:174 includes/class-rpch-strings.php:129
+msgid "Back"
+msgstr "رجوع"
+
+#: includes/class-rpch-config.php:175
+msgid "Open contact options"
+msgstr "فتح طرق التواصل"
+
+#: includes/class-rpch-config.php:176
+msgid "Close contact options"
+msgstr "إغلاق طرق التواصل"
+
+#: includes/class-rpch-config.php:177 includes/class-rpch-strings.php:284
+msgid "Contact"
+msgstr "تواصل"
+
+#: includes/class-rpch-config.php:178
+msgctxt "tab"
+msgid "Order"
+msgstr "الطلب"
+
+#: includes/class-rpch-config.php:179
+msgctxt "tab"
+msgid "Hours"
+msgstr "الساعات"
+
+#: includes/class-rpch-config.php:180
+msgctxt "tab"
+msgid "Message"
+msgstr "رسالة"
+
+#: includes/class-rpch-config.php:182
+msgid "Change branch"
+msgstr "تغيير الفرع"
+
+#: includes/class-rpch-config.php:183
+msgid "Choose a branch"
+msgstr "اختيار فرع"
+
+#: includes/class-rpch-config.php:184
+msgid "Opening hours: which branch?"
+msgstr "ساعات العمل: أي فرع؟"
+
+#: includes/class-rpch-config.php:185
+msgid "Order: which branch?"
+msgstr "الطلب: من أي فرع؟"
+
+#: includes/class-rpch-config.php:186
+msgid "Directions: which branch?"
+msgstr "الاتجاهات: إلى أي فرع؟"
+
+#: includes/class-rpch-config.php:187
+msgid "Message: which branch?"
+msgstr "الرسالة: إلى أي فرع؟"
+
+#: includes/class-rpch-config.php:188
+msgid "Search by city or street"
+msgstr "البحث بالمدينة أو الشارع"
+
+#: includes/class-rpch-config.php:189
+msgid "Nearest to me"
+msgstr "الأقرب إليّ"
+
+#: includes/class-rpch-config.php:190
+msgid "Finding your location…"
+msgstr "جارٍ تحديد مكانك…"
+
+#: includes/class-rpch-config.php:191
+msgid "Your location stays in this browser. We do not save it."
+msgstr "يبقى مكانك في هذا المتصفح. نحن لا نحفظه."
+
+#: includes/class-rpch-config.php:192
+msgid "We could not get your location. Search or choose from the list."
+msgstr "لم نتمكن من تحديد مكانك. ابحث أو اختر من القائمة."
+
+#. translators: %s: what the visitor searched for
+#: includes/class-rpch-config.php:194
+#, php-format
+msgid "No branch matches “%s”."
+msgstr "لا يوجد فرع يطابق “%s”."
+
+#: includes/class-rpch-config.php:195
+msgid "Show all branches"
+msgstr "عرض كل الفروع"
+
+#. translators: %s: distance in kilometres
+#: includes/class-rpch-config.php:197
+#, php-format
+msgid "%s km"
+msgstr "%s كم"
+
+#: includes/class-rpch-config.php:198
+msgid "Nearest"
+msgstr "الأقرب"
+
+#: includes/class-rpch-config.php:200
+msgid "Order or book"
+msgstr "الطلب أو الحجز"
+
+#: includes/class-rpch-config.php:203
+msgid "Send a message"
+msgstr "إرسال رسالة"
+
+#: includes/class-rpch-config.php:204
+msgid "Write to us here"
+msgstr "مراسلتنا من هنا"
+
+#: includes/class-rpch-config.php:205
+msgid "Follow us"
+msgstr "تابعنا"
+
+#: includes/class-rpch-config.php:206 includes/class-rpch-rankplus.php:401
+msgid "Address"
+msgstr "العنوان"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:208
+#, php-format
+msgid "Hours are in local time. It is now %s there."
+msgstr "الساعات بالتوقيت المحلي. الساعة هناك الآن %s."
+
+#: includes/class-rpch-config.php:209
+msgid "Open now"
+msgstr "مفتوح الآن"
+
+#: includes/class-rpch-config.php:210
+msgid "Closing soon"
+msgstr "يغلق قريبًا"
+
+#: includes/class-rpch-config.php:211 includes/class-rpch-hours.php:75
+#: includes/class-rpch-strings.php:44
+msgid "Closed"
+msgstr "مغلق"
+
+#: includes/class-rpch-config.php:212
+msgid "24 hours a day"
+msgstr "على مدار الساعة"
+
+#: includes/class-rpch-config.php:213 includes/class-rpch-hours.php:79
+#: includes/class-rpch-strings.php:45
+msgid "Open 24 hours"
+msgstr "مفتوح 24 ساعة"
+
+#. translators: %s: a clock time. Follows "Closing soon".
+#: includes/class-rpch-config.php:215
+#, php-format
+msgid "at %s"
+msgstr "الساعة %s"
+
+#. translators: %s: a clock time. Follows "Open now".
+#: includes/class-rpch-config.php:217
+#, php-format
+msgid "closes at %s"
+msgstr "يغلق الساعة %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:219
+#, php-format
+msgid "closes %1$s at %2$s"
+msgstr "يغلق يوم %1$s الساعة %2$s"
+
+#. translators: %s: a clock time. Follows "Closed".
+#: includes/class-rpch-config.php:221
+#, php-format
+msgid "opens at %s"
+msgstr "يفتح الساعة %s"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:223
+#, php-format
+msgid "opens tomorrow at %s"
+msgstr "يفتح غدًا الساعة %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:225
+#, php-format
+msgid "opens %1$s at %2$s"
+msgstr "يفتح يوم %1$s الساعة %2$s"
+
+#. translators: 1: date, 2: clock time
+#: includes/class-rpch-config.php:227
+#, php-format
+msgid "opens on %1$s at %2$s"
+msgstr "يفتح في %1$s الساعة %2$s"
+
+#: includes/class-rpch-data.php:27
+msgid "Local business"
+msgstr "نشاط تجاري محلي"
+
+#: includes/class-rpch-data.php:28
+msgid "Restaurant"
+msgstr "مطعم"
+
+#: includes/class-rpch-data.php:29
+msgid "Café"
+msgstr "مقهى"
+
+#: includes/class-rpch-data.php:30
+msgid "Bakery"
+msgstr "مخبز"
+
+#: includes/class-rpch-data.php:31
+msgid "Bar or pub"
+msgstr "حانة"
+
+#: includes/class-rpch-data.php:32
+msgid "Fast food"
+msgstr "وجبات سريعة"
+
+#: includes/class-rpch-data.php:33
+msgid "Ice cream shop"
+msgstr "محل مثلجات"
+
+#: includes/class-rpch-data.php:34
+msgid "Winery"
+msgstr "مصنع نبيذ"
+
+#: includes/class-rpch-data.php:35 includes/class-rpch-strings.php:205
+msgid "Store"
+msgstr "متجر"
+
+#: includes/class-rpch-data.php:36
+msgid "Clothing store"
+msgstr "متجر ملابس"
+
+#: includes/class-rpch-data.php:37
+msgid "Shoe store"
+msgstr "متجر أحذية"
+
+#: includes/class-rpch-data.php:38
+msgid "Jewelry store"
+msgstr "متجر مجوهرات"
+
+#: includes/class-rpch-data.php:39
+msgid "Bookstore"
+msgstr "مكتبة لبيع الكتب"
+
+#: includes/class-rpch-data.php:40
+msgid "Toy store"
+msgstr "متجر ألعاب"
+
+#: includes/class-rpch-data.php:41
+msgid "Electronics store"
+msgstr "متجر إلكترونيات"
+
+#: includes/class-rpch-data.php:42
+msgid "Furniture store"
+msgstr "متجر أثاث"
+
+#: includes/class-rpch-data.php:43
+msgid "Home goods store"
+msgstr "متجر أدوات منزلية"
+
+#: includes/class-rpch-data.php:44
+msgid "Hardware store"
+msgstr "متجر عدد وأدوات"
+
+#: includes/class-rpch-data.php:45
+msgid "Sporting goods store"
+msgstr "متجر رياضي"
+
+#: includes/class-rpch-data.php:46
+msgid "Pet store"
+msgstr "متجر حيوانات أليفة"
+
+#: includes/class-rpch-data.php:47
+msgid "Florist"
+msgstr "محل زهور"
+
+#: includes/class-rpch-data.php:48
+msgid "Grocery store"
+msgstr "بقالة"
+
+#: includes/class-rpch-data.php:49
+msgid "Convenience store"
+msgstr "متجر صغير"
+
+#: includes/class-rpch-data.php:50
+msgid "Beauty salon"
+msgstr "صالون تجميل"
+
+#: includes/class-rpch-data.php:51
+msgid "Hair salon"
+msgstr "صالون شعر"
+
+#: includes/class-rpch-data.php:52
+msgid "Nail salon"
+msgstr "صالون أظافر"
+
+#: includes/class-rpch-data.php:53
+msgid "Spa"
+msgstr "سبا"
+
+#: includes/class-rpch-data.php:54
+msgid "Gym"
+msgstr "صالة رياضية"
+
+#: includes/class-rpch-data.php:55
+msgid "Dental clinic"
+msgstr "عيادة أسنان"
+
+#: includes/class-rpch-data.php:56
+msgid "Medical clinic"
+msgstr "عيادة طبية"
+
+#: includes/class-rpch-data.php:57
+msgid "Doctor"
+msgstr "طبيب"
+
+#: includes/class-rpch-data.php:58
+msgid "Optician"
+msgstr "نظارات وبصريات"
+
+#: includes/class-rpch-data.php:59
+msgid "Pharmacy"
+msgstr "صيدلية"
+
+#: includes/class-rpch-data.php:60
+msgid "Auto repair shop"
+msgstr "ورشة سيارات"
+
+#: includes/class-rpch-data.php:61
+msgid "Car dealer"
+msgstr "معرض سيارات"
+
+#: includes/class-rpch-data.php:62
+msgid "Car rental"
+msgstr "تأجير سيارات"
+
+#: includes/class-rpch-data.php:63
+msgid "Gas station"
+msgstr "محطة وقود"
+
+#: includes/class-rpch-data.php:64
+msgid "Accountant"
+msgstr "محاسب"
+
+#: includes/class-rpch-data.php:65
+msgid "Lawyer"
+msgstr "محامٍ"
+
+#: includes/class-rpch-data.php:66
+msgid "Insurance agency"
+msgstr "وكالة تأمين"
+
+#: includes/class-rpch-data.php:67
+msgid "Real estate agency"
+msgstr "وكالة عقارية"
+
+#: includes/class-rpch-data.php:68
+msgid "Travel agency"
+msgstr "وكالة سفر"
+
+#: includes/class-rpch-data.php:69
+msgid "Hotel"
+msgstr "فندق"
+
+#: includes/class-rpch-data.php:70
+msgid "Guest house"
+msgstr "دار ضيافة"
+
+#: includes/class-rpch-data.php:71
+msgid "Child care"
+msgstr "رعاية أطفال"
+
+#: includes/class-rpch-data.php:72
+msgid "Electrician"
+msgstr "كهربائي"
+
+#: includes/class-rpch-data.php:73
+msgid "Plumber"
+msgstr "سبّاك"
+
+#: includes/class-rpch-data.php:74
+msgid "Heating and cooling"
+msgstr "تدفئة وتبريد"
+
+#: includes/class-rpch-data.php:75
+msgid "Building contractor"
+msgstr "مقاول بناء"
+
+#: includes/class-rpch-data.php:76
+msgid "Locksmith"
+msgstr "صانع أقفال"
+
+#: includes/class-rpch-data.php:77
+msgid "Moving company"
+msgstr "شركة نقل أثاث"
+
+#: includes/class-rpch-data.php:78
+msgid "Laundry"
+msgstr "مغسلة"
+
+#: includes/class-rpch-data.php:79
+msgid "Self storage"
+msgstr "مخازن للإيجار"
+
+#. translators: %d: form number
+#: includes/class-rpch-forms.php:84
+#, php-format
+msgid "Form %d"
+msgstr "نموذج %d"
+
+#: includes/class-rpch-rankplus.php:424
+msgid "Contact and locations"
+msgstr "التواصل والفروع"
+
+#: includes/class-rpch-rankplus.php:452
+msgid ""
+"These details are shared with Contact Hub. A change here also updates your "
+"main branch there, and the other way around."
+msgstr ""
+"هذه التفاصيل مشتركة مع Contact Hub. أي تغيير هنا يحدّث أيضًا الفرع الرئيسي "
+"هناك، والعكس صحيح."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:18
+#, php-format
+msgid "Works. Will dial %s"
+msgstr "يعمل. سيتصل بالرقم %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:20
+#, php-format
+msgid "Works. Opens %s"
+msgstr "يعمل. يفتح %s"
+
+#: includes/class-rpch-strings.php:21
+msgid "Short numbers work for calls only. Enter the full number."
+msgstr "الأرقام القصيرة تصلح للمكالمات فقط. أدخل الرقم الكامل."
+
+#. translators: 1: service name, 2: web address
+#: includes/class-rpch-strings.php:23
+#, php-format
+msgid "This link is not from %1$s. It should start with %2$s."
+msgstr "هذا الرابط ليس من %1$s. يجب أن يبدأ بـ %2$s."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:25
+#, php-format
+msgid "This is the %s home page. Paste the link to your own page."
+msgstr "هذه الصفحة الرئيسية لـ %s. الصق رابط صفحتك أنت."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:27
+#, php-format
+msgid "This number looks too short or too long. Example: %s"
+msgstr "يبدو هذا الرقم قصيرًا أو طويلًا جدًا. مثال: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:29
+#, php-format
+msgid "This does not look right. Example: %s"
+msgstr "لا يبدو هذا صحيحًا. مثال: %s"
+
+#: includes/class-rpch-strings.php:30
+msgid "Test"
+msgstr "اختبار"
+
+#: includes/class-rpch-strings.php:31
+msgid "Remove"
+msgstr "إزالة"
+
+#: includes/class-rpch-strings.php:32
+msgid "Name of this number"
+msgstr "اسم هذا الرقم"
+
+#: includes/class-rpch-strings.php:33
+msgid "Reservations"
+msgstr "الحجوزات"
+
+#: includes/class-rpch-strings.php:34
+msgid "Add another phone"
+msgstr "إضافة هاتف آخر"
+
+#: includes/class-rpch-strings.php:35
+msgid "Button text"
+msgstr "نص الزر"
+
+#: includes/class-rpch-strings.php:36
+msgid "Add a service…"
+msgstr "إضافة خدمة…"
+
+#: includes/class-rpch-strings.php:37
+msgid "Order here"
+msgstr "الطلب من هنا"
+
+#: includes/class-rpch-strings.php:38
+msgid "Opens at"
+msgstr "يفتح الساعة"
+
+#: includes/class-rpch-strings.php:39
+msgid "Closes at"
+msgstr "يغلق الساعة"
+
+#: includes/class-rpch-strings.php:40
+msgid "next day"
+msgstr "اليوم التالي"
+
+#: includes/class-rpch-strings.php:41
+msgid "Remove these hours"
+msgstr "إزالة هذه الساعات"
+
+#. translators: %s: weekday
+#: includes/class-rpch-strings.php:43
+#, php-format
+msgid "Open on %s"
+msgstr "مفتوح يوم %s"
+
+#: includes/class-rpch-strings.php:46
+msgid "Set hours"
+msgstr "تحديد الساعات"
+
+#: includes/class-rpch-strings.php:47
+msgid "Add hours"
+msgstr "إضافة ساعات"
+
+#: includes/class-rpch-strings.php:48
+msgid "24 hours"
+msgstr "24 ساعة"
+
+#: includes/class-rpch-strings.php:49
+msgid "Copy to…"
+msgstr "نسخ إلى…"
+
+#: includes/class-rpch-strings.php:50
+msgid "Use the same hours on"
+msgstr "استخدام الساعات نفسها في"
+
+#: includes/class-rpch-strings.php:51
+msgid "Copy hours"
+msgstr "نسخ الساعات"
+
+#: includes/class-rpch-strings.php:52
+msgid "Hours copied."
+msgstr "تم نسخ الساعات."
+
+#: includes/class-rpch-strings.php:53
+msgid ""
+"Type 7, 730 or 07:30. A closing time earlier than the opening time means the "
+"next day."
+msgstr ""
+"اكتب 7 أو 730 أو 07:30. إذا كان وقت الإغلاق قبل وقت الفتح فهو في اليوم "
+"التالي."
+
+#: includes/class-rpch-strings.php:54
+msgid "Date"
+msgstr "التاريخ"
+
+#: includes/class-rpch-strings.php:55
+msgid "Until (optional)"
+msgstr "حتى (اختياري)"
+
+#: includes/class-rpch-strings.php:56
+msgid "Name"
+msgstr "الاسم"
+
+#: includes/class-rpch-strings.php:57
+msgid "Holiday"
+msgstr "عطلة"
+
+#: includes/class-rpch-strings.php:58
+msgid "Set as closed"
+msgstr "تعيين كمغلق"
+
+#: includes/class-rpch-strings.php:59
+msgid "Remove date"
+msgstr "إزالة التاريخ"
+
+#: includes/class-rpch-strings.php:60
+msgid "Add a date"
+msgstr "إضافة تاريخ"
+
+#: includes/class-rpch-strings.php:61
+msgid "Send a message (form)"
+msgstr "إرسال رسالة (نموذج)"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:63
+#, php-format
+msgid "Move %s earlier"
+msgstr "تقديم %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:65
+#, php-format
+msgid "Move %s later"
+msgstr "تأخير %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:67
+#, php-format
+msgid "Remove %s"
+msgstr "إزالة %s"
+
+#: includes/class-rpch-strings.php:68
+msgid "Add a main button…"
+msgstr "إضافة زر رئيسي…"
+
+#: includes/class-rpch-strings.php:69
+msgid "Show “Powered by Rank+” at the bottom of the panel?"
+msgstr "هل تريد عرض “Powered by Rank+‎” في أسفل اللوحة؟"
+
+#: includes/class-rpch-strings.php:70
+msgid ""
+"It is a small text link to our site. The plugin works the same either way."
+msgstr "إنه رابط نصي صغير إلى موقعنا. تعمل الإضافة بالطريقة نفسها في الحالتين."
+
+#: includes/class-rpch-strings.php:71
+msgid "Yes, show it"
+msgstr "نعم، إظهاره"
+
+#: includes/class-rpch-strings.php:72
+msgid "No, leave it out"
+msgstr "لا، بدونه"
+
+#: includes/class-rpch-strings.php:73
+msgid "Floating button on computers"
+msgstr "زر عائم على أجهزة الكمبيوتر"
+
+#: includes/class-rpch-strings.php:74
+msgid "Stays in the corner of every page."
+msgstr "يبقى في زاوية كل صفحة."
+
+#: includes/class-rpch-strings.php:75
+msgid "Floating button on phones"
+msgstr "زر عائم على الجوال"
+
+#: includes/class-rpch-strings.php:76
+msgid "Has its own height setting."
+msgstr "له إعداد ارتفاع خاص به."
+
+#: includes/class-rpch-strings.php:77
+msgid "Links and menu items"
+msgstr "الروابط وعناصر القائمة"
+
+#: includes/class-rpch-strings.php:78
+msgid ""
+"Any link to #contact-hub opens the panel, with or without the floating "
+"button."
+msgstr "أي رابط إلى ‎#contact-hub يفتح اللوحة، مع الزر العائم أو بدونه."
+
+#: includes/class-rpch-strings.php:79
+msgid "On the page"
+msgstr "داخل الصفحة"
+
+#: includes/class-rpch-strings.php:80
+msgid ""
+"A block and a shortcode show branches or hours as ordinary page content."
+msgstr "مكوّن وكود قصير يعرضان الفروع أو الساعات كمحتوى عادي في الصفحة."
+
+#: includes/class-rpch-strings.php:81
+msgid "Same as the business"
+msgstr "مثل النشاط التجاري"
+
+#: includes/class-rpch-strings.php:82
+msgid "No form here"
+msgstr "بلا نموذج هنا"
+
+#: includes/class-rpch-strings.php:83
+msgid "No form"
+msgstr "بلا نموذج"
+
+#: includes/class-rpch-strings.php:84
+msgid "Another form, by shortcode"
+msgstr "نموذج آخر، بكود قصير"
+
+#: includes/class-rpch-strings.php:85
+msgid "Form"
+msgstr "النموذج"
+
+#: includes/class-rpch-strings.php:86
+msgid "A form that no longer exists"
+msgstr "نموذج لم يعد موجودًا"
+
+#: includes/class-rpch-strings.php:87
+msgid "Shortcode"
+msgstr "كود قصير"
+
+#: includes/class-rpch-strings.php:88
+msgid "New branch"
+msgstr "فرع جديد"
+
+#: includes/class-rpch-strings.php:89
+msgid "None"
+msgstr "بلا"
+
+#: includes/class-rpch-strings.php:90
+msgid "A page that no longer exists"
+msgstr "صفحة لم تعد موجودة"
+
+#: includes/class-rpch-strings.php:91
+msgid "Street and number"
+msgstr "الشارع والرقم"
+
+#: includes/class-rpch-strings.php:92
+msgid "City"
+msgstr "المدينة"
+
+#: includes/class-rpch-strings.php:93
+msgid "Postal code"
+msgstr "الرمز البريدي"
+
+#: includes/class-rpch-strings.php:94
+msgid "Your business"
+msgstr "نشاطك التجاري"
+
+#: includes/class-rpch-strings.php:96
+msgid "How to open it"
+msgstr "طريقة الفتح"
+
+#: includes/class-rpch-strings.php:97
+msgid "Done"
+msgstr "تم"
+
+#: includes/class-rpch-strings.php:98
+msgid "Check your business details"
+msgstr "تحقق من تفاصيل نشاطك التجاري"
+
+#: includes/class-rpch-strings.php:99
+msgid "This is your first branch. You can add more later."
+msgstr "هذا فرعك الأول. يمكنك إضافة المزيد لاحقًا."
+
+#: includes/class-rpch-strings.php:100
+msgid "Filled in from Rank+"
+msgstr "مأخوذ من Rank+"
+
+#: includes/class-rpch-strings.php:101
+msgid "Filled in from WooCommerce"
+msgstr "مأخوذ من WooCommerce"
+
+#: includes/class-rpch-strings.php:102
+msgid ""
+"We copied what you already gave there. Change anything that is out of date."
+msgstr "نسخنا ما أدخلته هناك من قبل. غيّر كل ما لم يعد صحيحًا."
+
+#: includes/class-rpch-strings.php:103
+msgid "Business name"
+msgstr "اسم النشاط التجاري"
+
+#: includes/class-rpch-strings.php:104
+msgid "Country"
+msgstr "البلد"
+
+#: includes/class-rpch-strings.php:105
+msgid "Choose a country"
+msgstr "اختيار بلد"
+
+#: includes/class-rpch-strings.php:106
+msgid "Used to read local phone numbers."
+msgstr "يُستخدم لقراءة أرقام الهواتف المحلية."
+
+#: includes/class-rpch-strings.php:108
+msgid "Set one day, then copy it to the others."
+msgstr "حدّد يومًا واحدًا ثم انسخه إلى الأيام الأخرى."
+
+#: includes/class-rpch-strings.php:109
+msgid "Paste your links and numbers"
+msgstr "الصق روابطك وأرقامك"
+
+#: includes/class-rpch-strings.php:110
+msgid "Add what you have and skip the rest. Empty channels never show."
+msgstr "أضف ما لديك وتجاوز الباقي. القنوات الفارغة لا تظهر أبدًا."
+
+#: includes/class-rpch-strings.php:111
+msgid "Ordering and booking"
+msgstr "الطلب والحجز"
+
+#: includes/class-rpch-strings.php:112
+msgid "Contact form"
+msgstr "نموذج التواصل"
+
+#: includes/class-rpch-strings.php:113
+msgid "Use a form you already have. It opens inside the panel."
+msgstr "استخدم نموذجًا لديك بالفعل. يفتح داخل اللوحة."
+
+#: includes/class-rpch-strings.php:114
+msgid "Main buttons"
+msgstr "الأزرار الرئيسية"
+
+#: includes/class-rpch-strings.php:115
+msgid "Up to four, shown first in this order."
+msgstr "حتى أربعة، تظهر أولًا بهذا الترتيب."
+
+#: includes/class-rpch-strings.php:116
+msgid "Choose how visitors open it"
+msgstr "اختر كيف يفتحها الزوار"
+
+#: includes/class-rpch-strings.php:117
+msgid "Turn on as many as you like."
+msgstr "فعّل ما تشاء منها."
+
+#: includes/class-rpch-strings.php:118
+msgid "One more choice"
+msgstr "اختيار واحد آخر"
+
+#: includes/class-rpch-strings.php:119
+msgid "Your contact hub is ready"
+msgstr "Contact Hub جاهز"
+
+#: includes/class-rpch-strings.php:120
+msgid "It is on your site now. Here is what you can do next."
+msgstr "هو على موقعك الآن. إليك ما يمكنك فعله بعد ذلك."
+
+#: includes/class-rpch-strings.php:121
+msgid "Add it to your menu"
+msgstr "إضافته إلى قائمتك"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:123
+#, php-format
+msgid "In Appearance, Menus, add a custom link with this address: %s"
+msgstr "في المظهر، القوائم، أضف رابطًا مخصصًا بهذا العنوان: %s"
+
+#: includes/class-rpch-strings.php:124
+msgid "Create a Locations page"
+msgstr "إنشاء صفحة للفروع"
+
+#: includes/class-rpch-strings.php:125
+msgid ""
+"A page with every branch, its address and hours. A visible page is clearer "
+"for search engines than a closed panel. We save it as a draft for you to "
+"check."
+msgstr ""
+"صفحة فيها كل فرع وعنوانه وساعاته. الصفحة الظاهرة أوضح لمحركات البحث من لوحة "
+"مغلقة. نحفظها كمسودة لتراجعها."
+
+#: includes/class-rpch-strings.php:126
+msgid "Add your other branches"
+msgstr "إضافة فروعك الأخرى"
+
+#: includes/class-rpch-strings.php:127
+msgid "Duplicate the first one and change what is different."
+msgstr "كرّر الفرع الأول وغيّر ما يختلف."
+
+#: includes/class-rpch-strings.php:128
+msgid "Open branches"
+msgstr "فتح الفروع"
+
+#: includes/class-rpch-strings.php:130
+msgid "Finish and show it on the site"
+msgstr "إنهاء والعرض على الموقع"
+
+#: includes/class-rpch-strings.php:131
+msgid "Continue"
+msgstr "متابعة"
+
+#: includes/class-rpch-strings.php:132
+msgid "See it on your site"
+msgstr "عرضه على موقعك"
+
+#: includes/class-rpch-strings.php:134
+msgid "The order here is the order visitors see."
+msgstr "يرى الزوار الفروع بالترتيب الظاهر هنا."
+
+#: includes/class-rpch-strings.php:135
+msgid "Add branch"
+msgstr "إضافة فرع"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:137
+#, php-format
+msgid "Move %s up"
+msgstr "نقل %s لأعلى"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:139
+#, php-format
+msgid "Move %s down"
+msgstr "نقل %s لأسفل"
+
+#: includes/class-rpch-strings.php:140
+msgid "Main"
+msgstr "رئيسي"
+
+#: includes/class-rpch-strings.php:141
+msgid "Hidden"
+msgstr "مخفي"
+
+#: includes/class-rpch-strings.php:142
+msgid "No address yet"
+msgstr "لا يوجد عنوان بعد"
+
+#: includes/class-rpch-strings.php:143
+msgid "Edit"
+msgstr "تحرير"
+
+#: includes/class-rpch-strings.php:144
+msgid "Duplicate"
+msgstr "تكرار"
+
+#: includes/class-rpch-strings.php:146
+msgid "Hide"
+msgstr "إخفاء"
+
+#: includes/class-rpch-strings.php:147
+msgid "Shared by all branches."
+msgstr "مشترك بين كل الفروع."
+
+#: includes/class-rpch-strings.php:148
+msgid "Move your settings"
+msgstr "نقل إعداداتك"
+
+#: includes/class-rpch-strings.php:149
+msgid "Take everything to another site, or keep a copy."
+msgstr "انقل كل شيء إلى موقع آخر، أو احتفظ بنسخة."
+
+#: includes/class-rpch-strings.php:150
+msgid "Export settings"
+msgstr "تصدير الإعدادات"
+
+#: includes/class-rpch-strings.php:151
+msgid "Import settings"
+msgstr "استيراد الإعدادات"
+
+#: includes/class-rpch-strings.php:153
+msgid "Paste a link or a number. We check it as you type."
+msgstr "الصق رابطًا أو رقمًا. نتحقق منه أثناء الكتابة."
+
+#: includes/class-rpch-strings.php:154
+msgid ""
+"Up to four large buttons at the top. While you are closed, WhatsApp or the "
+"form moves ahead of the phone."
+msgstr ""
+"حتى أربعة أزرار كبيرة في الأعلى. عندما تكون مغلقًا، يتقدم WhatsApp أو النموذج "
+"على الهاتف."
+
+#: includes/class-rpch-strings.php:155
+msgid "Talk to you"
+msgstr "التحدث إليك"
+
+#: includes/class-rpch-strings.php:156
+msgid "WhatsApp message to start with"
+msgstr "رسالة WhatsApp الأولى"
+
+#: includes/class-rpch-strings.php:157
+msgid "Visitors can change it before sending."
+msgstr "يمكن للزوار تغييرها قبل الإرسال."
+
+#: includes/class-rpch-strings.php:159
+msgid "Built from the branch address. Nothing to paste."
+msgstr "يُبنى من عنوان الفرع. لا حاجة إلى لصق شيء."
+
+#: includes/class-rpch-strings.php:161
+msgid "Other official profiles"
+msgstr "حسابات رسمية أخرى"
+
+#: includes/class-rpch-strings.php:162
+msgid ""
+"One address per line. Visitors do not see these; they tell search engines "
+"that the profiles are yours."
+msgstr ""
+"عنوان واحد في كل سطر. لا يراها الزوار؛ فهي تخبر محركات البحث أن هذه الحسابات "
+"لك."
+
+#: includes/class-rpch-strings.php:163
+msgid "Its form plugin is not active."
+msgstr "إضافة النماذج الخاصة به غير مفعّلة."
+
+#: includes/class-rpch-strings.php:164
+msgid "The form was deleted or is not published."
+msgstr "حُذف النموذج أو لم يُنشر."
+
+#: includes/class-rpch-strings.php:165
+msgid "No active plugin answers to its shortcode."
+msgstr "لا توجد إضافة مفعّلة تتعرف على كوده القصير."
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:167
+#, php-format
+msgid "%s has no working form"
+msgstr "لا يوجد نموذج يعمل في %s"
+
+#: includes/class-rpch-strings.php:168
+msgid "The default form does not work"
+msgstr "النموذج الافتراضي لا يعمل"
+
+#: includes/class-rpch-strings.php:169
+msgid "Visitors do not see a form there until you choose another."
+msgstr "لا يرى الزوار نموذجًا هناك حتى تختار غيره."
+
+#: includes/class-rpch-strings.php:170
+msgid "Choose a form"
+msgstr "اختيار نموذج"
+
+#: includes/class-rpch-strings.php:172
+msgid ""
+"Use a form you already have. It opens inside the panel and keeps its own "
+"validation, spam protection and messages."
+msgstr ""
+"استخدم نموذجًا لديك بالفعل. يفتح داخل اللوحة ويحتفظ بالتحقق والحماية من "
+"الرسائل المزعجة والرسائل الخاصة به."
+
+#: includes/class-rpch-strings.php:173
+msgid "Default form"
+msgstr "النموذج الافتراضي"
+
+#: includes/class-rpch-strings.php:174
+msgid "Used by every branch that does not have its own."
+msgstr "يستخدمه كل فرع ليس له نموذج خاص."
+
+#: includes/class-rpch-strings.php:175
+msgid "Form plugins on this site"
+msgstr "إضافات النماذج على هذا الموقع"
+
+#: includes/class-rpch-strings.php:176
+msgid "1 form"
+msgstr "نموذج واحد"
+
+#. translators: %s: number of forms
+#: includes/class-rpch-strings.php:178
+#, php-format
+msgid "%s forms"
+msgstr "عدد النماذج: %s"
+
+#: includes/class-rpch-strings.php:179
+msgid "No form plugin found"
+msgstr "لم يُعثر على إضافة نماذج"
+
+#: includes/class-rpch-strings.php:180
+msgid "Install any of the plugins below, or use a shortcode."
+msgstr "ثبّت إحدى الإضافات أدناه، أو استخدم كودًا قصيرًا."
+
+#. translators: %s: list of form plugins
+#: includes/class-rpch-strings.php:182
+#, php-format
+msgid "Supported: %s"
+msgstr "المدعومة: %s"
+
+#: includes/class-rpch-strings.php:183
+msgid ""
+"A form plugin loads its own files on every page where the panel is, as it "
+"does on a page with its form."
+msgstr ""
+"تحمّل إضافة النماذج ملفاتها في كل صفحة تظهر فيها اللوحة، كما تفعل في صفحة "
+"فيها نموذجها."
+
+#: includes/class-rpch-strings.php:184
+msgid "Using an Elementor form"
+msgstr "استخدام نموذج Elementor"
+
+#: includes/class-rpch-strings.php:185
+msgid ""
+"The Form widget is part of Elementor Pro. Save a section that holds your "
+"form as a template, and it will appear in the list above."
+msgstr ""
+"ودجت النموذج جزء من Elementor Pro. احفظ قسمًا يحتوي على نموذجك كقالب، وسيظهر "
+"في القائمة أعلاه."
+
+#: includes/class-rpch-strings.php:186
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the left of this site."
+msgstr ""
+"يبقيه الوضع التلقائي في الجانب المقابل لزر إمكانية الوصول، وهو على اليسار في "
+"هذا الموقع."
+
+#: includes/class-rpch-strings.php:187
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the right of this site."
+msgstr ""
+"يبقيه الوضع التلقائي في الجانب المقابل لزر إمكانية الوصول، وهو على اليمين في "
+"هذا الموقع."
+
+#: includes/class-rpch-strings.php:188
+msgid "Automatic puts it on the right."
+msgstr "يضعه الوضع التلقائي على اليمين."
+
+#: includes/class-rpch-strings.php:189
+msgid "White text reads well on this color."
+msgstr "النص الأبيض مقروء جيدًا على هذا اللون."
+
+#: includes/class-rpch-strings.php:190
+msgid "This color is light, so we use dark text on it."
+msgstr "هذا اللون فاتح، لذلك نستخدم عليه نصًا داكنًا."
+
+#: includes/class-rpch-strings.php:191
+msgid "Links on white use a darker shade of it."
+msgstr "تستخدم الروابط على الأبيض درجة أغمق منه."
+
+#: includes/class-rpch-strings.php:193
+msgid "The panel uses your site’s own font."
+msgstr "تستخدم اللوحة خط موقعك."
+
+#: includes/class-rpch-strings.php:194
+msgid "Color"
+msgstr "اللون"
+
+#: includes/class-rpch-strings.php:195
+msgid "Your own color"
+msgstr "لون خاص بك"
+
+#: includes/class-rpch-strings.php:196
+msgid "Floating button"
+msgstr "الزر العائم"
+
+#: includes/class-rpch-strings.php:197
+msgid "Shape"
+msgstr "الشكل"
+
+#: includes/class-rpch-strings.php:198
+msgid "With text"
+msgstr "مع نص"
+
+#: includes/class-rpch-strings.php:199
+msgid "Circle"
+msgstr "دائرة"
+
+#: includes/class-rpch-strings.php:200
+msgid "Square"
+msgstr "مربع"
+
+#: includes/class-rpch-strings.php:201
+msgid "Icon"
+msgstr "الأيقونة"
+
+#: includes/class-rpch-strings.php:202
+msgid "Chat"
+msgstr "محادثة"
+
+#: includes/class-rpch-strings.php:204
+msgid "Pin"
+msgstr "دبوس"
+
+#: includes/class-rpch-strings.php:206
+msgid "Text"
+msgstr "النص"
+
+#: includes/class-rpch-strings.php:208
+msgid "Without text the button is a circle."
+msgstr "بدون نص يكون الزر دائرة."
+
+#: includes/class-rpch-strings.php:209
+msgid "Read aloud by screen readers in this shape."
+msgstr "تقرؤه برامج قراءة الشاشة بصوت عالٍ في هذا الشكل."
+
+#: includes/class-rpch-strings.php:210
+msgid "Size"
+msgstr "الحجم"
+
+#: includes/class-rpch-strings.php:211
+msgid "Small"
+msgstr "صغير"
+
+#: includes/class-rpch-strings.php:212
+msgid "Medium"
+msgstr "متوسط"
+
+#: includes/class-rpch-strings.php:213
+msgid "Large"
+msgstr "كبير"
+
+#: includes/class-rpch-strings.php:214
+msgid "Side"
+msgstr "الجانب"
+
+#: includes/class-rpch-strings.php:215
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: includes/class-rpch-strings.php:216
+msgid "Left"
+msgstr "يسار"
+
+#: includes/class-rpch-strings.php:217
+msgid "Right"
+msgstr "يمين"
+
+#: includes/class-rpch-strings.php:218
+msgid "Distance from the bottom, computers"
+msgstr "المسافة من الأسفل، أجهزة الكمبيوتر"
+
+#: includes/class-rpch-strings.php:219
+msgid "Distance from the bottom, phones"
+msgstr "المسافة من الأسفل، الجوال"
+
+#: includes/class-rpch-strings.php:220
+msgid "Light or dark"
+msgstr "فاتح أو داكن"
+
+#: includes/class-rpch-strings.php:221
+msgid "Automatic follows each visitor’s device."
+msgstr "يتبع الوضع التلقائي جهاز كل زائر."
+
+#: includes/class-rpch-strings.php:222
+msgid "Light"
+msgstr "فاتح"
+
+#: includes/class-rpch-strings.php:223
+msgid "Dark"
+msgstr "داكن"
+
+#: includes/class-rpch-strings.php:224
+msgid "Credit"
+msgstr "الإشارة إلى المطوّر"
+
+#: includes/class-rpch-strings.php:225
+msgid "The whole panel"
+msgstr "اللوحة كاملة"
+
+#: includes/class-rpch-strings.php:226
+msgid "The contact form"
+msgstr "نموذج التواصل"
+
+#: includes/class-rpch-strings.php:227
+msgid "The list of branches"
+msgstr "قائمة الفروع"
+
+#: includes/class-rpch-strings.php:229
+msgid "Use one or all of them. Each works on its own."
+msgstr "استخدم واحدة أو كلها. كل واحدة تعمل وحدها."
+
+#: includes/class-rpch-strings.php:230
+msgid "Links you can use anywhere"
+msgstr "روابط تستخدمها في أي مكان"
+
+#: includes/class-rpch-strings.php:231
+msgid ""
+"Put one of these in a menu, a button or an image. Add it to the end of a "
+"page address for ads, emails and QR codes."
+msgstr ""
+"ضع أحدها في قائمة أو زر أو صورة. أضفه إلى نهاية عنوان صفحة للإعلانات "
+"والرسائل ورموز QR."
+
+#: includes/class-rpch-strings.php:232
+msgid "Straight to one branch"
+msgstr "مباشرة إلى فرع واحد"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:234
+#, php-format
+msgid ""
+"Add -hours, -order, -navigate or -form to open that part, for example %s"
+msgstr "أضف ‎-hours أو ‎-order أو ‎-navigate أو ‎-form لفتح ذلك الجزء، مثل %s"
+
+#: includes/class-rpch-strings.php:235
+msgid "Where to put a link"
+msgstr "أين تضع الرابط"
+
+#: includes/class-rpch-strings.php:236
+msgid "WordPress menu"
+msgstr "قائمة WordPress"
+
+#: includes/class-rpch-strings.php:237
+msgid "Appearance, Menus, Custom Links. Paste the link as the URL."
+msgstr "المظهر، القوائم، روابط مخصصة. الصق الرابط في خانة الرابط."
+
+#: includes/class-rpch-strings.php:238
+msgid "Block editor button"
+msgstr "زر في محرر المكوّنات"
+
+#: includes/class-rpch-strings.php:239
+msgid "Select the button, choose Link and paste."
+msgstr "حدد الزر، واختر “رابط” ثم الصق."
+
+#: includes/class-rpch-strings.php:240
+msgid "Select the button or image and paste it in the Link field."
+msgstr "حدد الزر أو الصورة والصقه في خانة الرابط."
+
+#: includes/class-rpch-strings.php:241
+msgid "Show it on a page"
+msgstr "عرضه في صفحة"
+
+#: includes/class-rpch-strings.php:242
+msgid ""
+"In the block editor, search for “Contact Hub”. Elsewhere, use a shortcode."
+msgstr ""
+"في محرر المكوّنات، ابحث عن “Contact Hub”. في الأماكن الأخرى استخدم كودًا قصيرًا."
+
+#: includes/class-rpch-strings.php:243
+msgid "All branches with hours"
+msgstr "كل الفروع مع الساعات"
+
+#: includes/class-rpch-strings.php:244
+msgid "Hours of one branch"
+msgstr "ساعات فرع واحد"
+
+#: includes/class-rpch-strings.php:246
+msgid "Pages with the floating button"
+msgstr "الصفحات التي فيها الزر العائم"
+
+#: includes/class-rpch-strings.php:247
+msgid "Links keep working on every page."
+msgstr "تستمر الروابط في العمل في كل صفحة."
+
+#: includes/class-rpch-strings.php:248
+msgid "All pages"
+msgstr "كل الصفحات"
+
+#: includes/class-rpch-strings.php:249
+msgid "Only on some"
+msgstr "في بعض الصفحات فقط"
+
+#: includes/class-rpch-strings.php:250
+msgid "All except some"
+msgstr "كل الصفحات ما عدا بعضها"
+
+#: includes/class-rpch-strings.php:251
+msgid "Add a page…"
+msgstr "إضافة صفحة…"
+
+#: includes/class-rpch-strings.php:252
+msgid "Copy"
+msgstr "نسخ"
+
+#: includes/class-rpch-strings.php:253
+msgid "Draft created. Open it"
+msgstr "أُنشئت المسودة. فتح المسودة"
+
+#: includes/class-rpch-strings.php:254
+msgid "The draft is saved under Pages."
+msgstr "المسودة محفوظة ضمن الصفحات."
+
+#: includes/class-rpch-strings.php:255
+msgid "Logo"
+msgstr "الشعار"
+
+#: includes/class-rpch-strings.php:256
+msgid "Choose an image"
+msgstr "اختيار صورة"
+
+#: includes/class-rpch-strings.php:257
+msgid ""
+"Google asks for an address, so this branch is left out of the structured "
+"data until you add one."
+msgstr ""
+"يطلب Google عنوانًا، لذلك يبقى هذا الفرع خارج البيانات المنظمة حتى تضيف واحدًا."
+
+#: includes/class-rpch-strings.php:258
+msgid "Included"
+msgstr "مُدرج"
+
+#: includes/class-rpch-strings.php:259
+msgid "name"
+msgstr "الاسم"
+
+#: includes/class-rpch-strings.php:260
+msgid "address"
+msgstr "العنوان"
+
+#: includes/class-rpch-strings.php:261
+msgid "phone"
+msgstr "الهاتف"
+
+#: includes/class-rpch-strings.php:262
+msgid "email"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-rpch-strings.php:263
+msgid "map location"
+msgstr "المكان على الخريطة"
+
+#: includes/class-rpch-strings.php:264
+msgid "opening hours"
+msgstr "ساعات العمل"
+
+#: includes/class-rpch-strings.php:265
+msgid "special dates"
+msgstr "تواريخ خاصة"
+
+#: includes/class-rpch-strings.php:267
+msgid "Delete branch"
+msgstr "حذف الفرع"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:269
+#, php-format
+msgid "Delete %s? This cannot be undone after you save."
+msgstr "هل تريد حذف %s؟ لا يمكن التراجع بعد الحفظ."
+
+#: includes/class-rpch-strings.php:270
+msgid "These details are shared with Rank+"
+msgstr "هذه التفاصيل مشتركة مع Rank+"
+
+#: includes/class-rpch-strings.php:271
+msgid ""
+"This is your main branch. If you change its phone, email or address here or "
+"in Rank+ under AI agents, both are updated."
+msgstr ""
+"هذا فرعك الرئيسي. إذا غيّرت هاتفه أو بريده أو عنوانه هنا أو في Rank+ ضمن "
+"وكلاء الذكاء الاصطناعي، يتحدث الاثنان."
+
+#: includes/class-rpch-strings.php:272
+msgid "Details"
+msgstr "التفاصيل"
+
+#: includes/class-rpch-strings.php:273
+msgid "Branch name"
+msgstr "اسم الفرع"
+
+#: includes/class-rpch-strings.php:274
+msgid "Name in links"
+msgstr "الاسم في الروابط"
+
+#: includes/class-rpch-strings.php:275
+msgid "Region or state"
+msgstr "المنطقة أو الولاية"
+
+#: includes/class-rpch-strings.php:276
+msgid "Latitude"
+msgstr "خط العرض"
+
+#: includes/class-rpch-strings.php:277
+msgid ""
+"In Google Maps, right-click the place, copy both numbers and paste them here."
+msgstr ""
+"في خرائط Google، انقر بزر الفأرة الأيمن على المكان، وانسخ الرقمين والصقهما "
+"هنا."
+
+#: includes/class-rpch-strings.php:278
+msgid "Longitude"
+msgstr "خط الطول"
+
+#: includes/class-rpch-strings.php:279
+msgid "Used for directions and “Nearest to me”."
+msgstr "يُستخدم للاتجاهات ولـ “الأقرب إليّ”."
+
+#: includes/class-rpch-strings.php:280
+msgid "Time zone"
+msgstr "المنطقة الزمنية"
+
+#: includes/class-rpch-strings.php:281
+msgid "“Open now” follows this clock, not the visitor’s."
+msgstr "يتبع “مفتوح الآن” هذه الساعة، لا ساعة الزائر."
+
+#: includes/class-rpch-strings.php:282
+msgid "Main branch"
+msgstr "الفرع الرئيسي"
+
+#: includes/class-rpch-strings.php:283
+msgid "Make this the main branch"
+msgstr "تعيينه كفرع رئيسي"
+
+#: includes/class-rpch-strings.php:285
+msgid "Leave empty to use the message of the business."
+msgstr "اتركه فارغًا لاستخدام رسالة النشاط التجاري."
+
+#: includes/class-rpch-strings.php:286
+msgid "Holidays and special dates"
+msgstr "العطل والتواريخ الخاصة"
+
+#: includes/class-rpch-strings.php:287
+msgid "These replace the weekly hours on that date."
+msgstr "تحل هذه محل الساعات الأسبوعية في ذلك التاريخ."
+
+#: includes/class-rpch-strings.php:288
+msgid "Good to know"
+msgstr "معلومات مفيدة"
+
+#: includes/class-rpch-strings.php:289
+msgid "Parking, entrance, kosher certificate and so on."
+msgstr "المواقف والمدخل وشهادة الحلال أو الكوشر وغيرها."
+
+#: includes/class-rpch-strings.php:290
+msgid "Note"
+msgstr "ملاحظة"
+
+#: includes/class-rpch-strings.php:291
+msgid "Parking"
+msgstr "مواقف السيارات"
+
+#: includes/class-rpch-strings.php:292
+msgid "Entrance"
+msgstr "المدخل"
+
+#: includes/class-rpch-strings.php:293
+msgid "Check mark"
+msgstr "علامة صح"
+
+#: includes/class-rpch-strings.php:294
+msgid "Add a note"
+msgstr "إضافة ملاحظة"
+
+#: includes/class-rpch-strings.php:295
+msgid "Form and page"
+msgstr "النموذج والصفحة"
+
+#: includes/class-rpch-strings.php:296
+msgid "This branch’s page"
+msgstr "صفحة هذا الفرع"
+
+#: includes/class-rpch-strings.php:297
+msgid "Optional."
+msgstr "اختياري."
+
+#: includes/class-rpch-strings.php:298
+msgid "What search engines and assistants can read"
+msgstr "ما يمكن لمحركات البحث والمساعدين قراءته"
+
+#: includes/class-rpch-strings.php:299
+msgid "The same details visitors see, in a form that is clear to machines too."
+msgstr "التفاصيل نفسها التي يراها الزوار، بصيغة واضحة للأجهزة أيضًا."
+
+#: includes/class-rpch-strings.php:300
+msgid "Kind of business"
+msgstr "نوع النشاط"
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:302
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (نسخة)"
+
+#: includes/class-rpch-strings.php:303
+msgid "Saved. The changes are on your site."
+msgstr "تم الحفظ. التغييرات على موقعك."
+
+#: includes/class-rpch-strings.php:304
+msgid "That did not work. Check your connection and try again."
+msgstr "لم ينجح ذلك. تحقق من اتصالك وحاول مرة أخرى."
+
+#: includes/class-rpch-strings.php:305
+msgid "This is not a Contact Hub settings file."
+msgstr "هذا ليس ملف إعدادات Contact Hub."
+
+#: includes/class-rpch-strings.php:306
+msgid "Replace the current settings with this file?"
+msgstr "هل تريد استبدال الإعدادات الحالية بهذا الملف؟"
+
+#. translators: %s: list of branch names
+#: includes/class-rpch-strings.php:308
+#, php-format
+msgid "Branches in the file: %s."
+msgstr "الفروع في الملف: %s."
+
+#: includes/class-rpch-strings.php:309
+msgid "Shortcodes in the file"
+msgstr "الأكواد القصيرة في الملف"
+
+#: includes/class-rpch-strings.php:310
+msgid "Go on only if you know them."
+msgstr "تابع فقط إذا كنت تعرفها."
+
+#: includes/class-rpch-strings.php:311
+msgid "It comes from another site, so choose the logo, forms and pages again."
+msgstr "الملف من موقع آخر، لذلك اختر الشعار والنماذج والصفحات من جديد."
+
+#: includes/class-rpch-strings.php:312
+msgid "Nothing changes on your site until you press Save."
+msgstr "لا يتغير شيء على موقعك حتى تضغط “حفظ”."
+
+#: includes/class-rpch-strings.php:313
+msgid "Replace"
+msgstr "استبدال"
+
+#: includes/class-rpch-strings.php:314
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:316
+#, php-format
+msgid "Copied: %s"
+msgstr "تم النسخ: %s"
+
+#: includes/class-rpch-strings.php:317
+msgid "Preview"
+msgstr "معاينة"
+
+#: includes/class-rpch-strings.php:318
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#: includes/class-rpch-strings.php:319
+msgid "Changes not saved yet"
+msgstr "توجد تغييرات لم تُحفظ بعد"
+
+#: includes/class-rpch-strings.php:320
+msgid "Everything is saved"
+msgstr "كل شيء محفوظ"
+
+#: includes/class-rpch-strings.php:321
+msgid "Save"
+msgstr "حفظ"
+
+#: includes/class-rpch-strings.php:323
+msgid "Device"
+msgstr "الجهاز"
+
+#: includes/class-rpch-strings.php:324
+msgid "Computer"
+msgstr "كمبيوتر"
+
+#: includes/class-rpch-strings.php:326
+msgid "From the makers of Rank+"
+msgstr "من صنّاع Rank+"
+
+#: includes/class-rpch-strings.php:327
+msgid ""
+"This free plugin is built by the team behind Rank+, the smart organic SEO "
+"platform: site audits, content and ongoing optimization, all from one "
+"dashboard."
+msgstr ""
+"هذه الإضافة المجانية من تطوير الفريق الذي يقف وراء Rank+، منصة تحسين محركات "
+"البحث العضوي الذكية: فحوصات الموقع والمحتوى والتحسين المستمر، كل ذلك من لوحة "
+"تحكم واحدة."
+
+#: includes/class-rpch-strings.php:328
+msgid "Discover Rank+"
+msgstr "اكتشف Rank+"
+
+#: includes/class-rpch-strings.php:332
+msgid "Your form opens here."
+msgstr "يفتح نموذجك هنا."

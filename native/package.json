@@ -1,0 +1,35 @@
+{
+	"name": "@rankplus/emdash-contact-hub",
+	"version": "1.0.0",
+	"description": "Contact hub for EmDash sites: phone, WhatsApp, directions, opening hours and booking in one panel, for one branch or many.",
+	"keywords": ["emdash", "emdash-plugin", "contact", "whatsapp", "opening-hours"],
+	"homepage": "https://www.rankplus.io/",
+	"repository": { "type": "git", "url": "git+https://github.com/rankplusai/emdash-contact-hub-npm.git" },
+	"bugs": { "url": "https://www.rankplus.io/en/contact/" },
+	"author": { "name": "Rank+", "url": "https://www.rankplus.io/" },
+	"type": "module",
+	"license": "GPL-2.0-or-later",
+	"main": "./dist/index.mjs",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.mts",
+			"import": "./dist/index.mjs"
+		},
+		"./admin": {
+			"types": "./dist/admin.d.mts",
+			"import": "./dist/admin.mjs"
+		}
+	},
+	"files": ["dist", "README.md", "LICENSE"],
+	"publishConfig": { "access": "public" },
+	"scripts": {
+		"build": "tsdown",
+		"test": "npm run build && vitest run",
+		"typecheck": "tsc --noEmit",
+		"prepublishOnly": "cd .. && npm run gen && npm run build -w native"
+	},
+	"peerDependencies": {
+		"emdash": ">=1.8.0",
+		"react": "^18.0.0 || ^19.0.0"
+	}
+}

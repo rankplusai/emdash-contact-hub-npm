@@ -1,0 +1,1905 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact+ - Contact Hub By Rank+ 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.rankplus.io/en/contact/\n"
+"POT-Creation-Date: 2026-12-25 14:48+0200\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: contactplus-hub-by-rankplus\n"
+
+#: includes/class-rpch-about.php:44 includes/class-rpch-strings.php:329
+msgid "Support"
+msgstr "Поддержка"
+
+#: includes/class-rpch-about.php:45
+msgid "Rate this plugin"
+msgstr "Оценить плагин"
+
+#: includes/class-rpch-about.php:53 includes/class-rpch-strings.php:331
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+#: includes/class-rpch-about.php:82
+msgid "Is Contact+ working well for you?"
+msgstr "Contact+ хорошо работает у вас?"
+
+#: includes/class-rpch-about.php:83
+msgid ""
+"A short review on WordPress.org helps other site owners find it. It takes "
+"about a minute."
+msgstr ""
+"Короткий отзыв на WordPress.org помогает другим владельцам сайтов найти "
+"плагин. Это займёт около минуты."
+
+#: includes/class-rpch-about.php:84 includes/class-rpch-strings.php:330
+msgid "Rate on WordPress.org"
+msgstr "Оценить на WordPress.org"
+
+#: includes/class-rpch-about.php:85
+msgid "Maybe later"
+msgstr "Может быть, позже"
+
+#: includes/class-rpch-about.php:85
+msgid "I already did"
+msgstr "Отзыв уже оставлен"
+
+#: includes/class-rpch-about.php:85
+msgid "Don’t ask again"
+msgstr "Больше не спрашивать"
+
+#: includes/class-rpch-about.php:94 includes/class-rpch-admin.php:188
+msgid "You are not allowed to change these settings."
+msgstr "У вас нет прав на изменение этих настроек."
+
+#: includes/class-rpch-admin.php:37
+msgid ""
+"The plugin sends nothing to its makers and sets no cookies. What your "
+"contact form collects is described by your form plugin."
+msgstr ""
+"Плагин ничего не отправляет своим разработчикам и не использует файлы "
+"cookie. О данных, которые собирает контактная форма, рассказано в описании "
+"вашего плагина форм."
+
+#: includes/class-rpch-admin.php:39
+msgid ""
+"When you choose a branch in the contact panel, your browser keeps that "
+"choice, so the panel opens on the same branch next time. The choice is not "
+"sent to us, and you can remove it by clearing the data of this site in your "
+"browser."
+msgstr ""
+"Когда вы выбираете филиал в панели контактов, браузер запоминает выбор, "
+"чтобы в следующий раз панель открылась на том же филиале. Выбор не "
+"отправляется нам, его можно удалить, очистив данные этого сайта в браузере."
+
+#: includes/class-rpch-admin.php:40
+msgid ""
+"We ask for your location only when you press “Nearest to me”. The distance "
+"to our branches is worked out in your browser. Your location is not sent to "
+"us and not saved."
+msgstr ""
+"Мы запрашиваем ваше местоположение, только когда вы нажимаете «Ближайший ко "
+"мне». Расстояние до наших филиалов вычисляется в вашем браузере. "
+"Местоположение не отправляется нам и не сохраняется."
+
+#: includes/class-rpch-admin.php:41
+msgid ""
+"The contact panel has links to other services, such as chat, maps, ordering "
+"and social networks. A service receives information about you only when you "
+"press its link, and then its own privacy policy applies."
+msgstr ""
+"В панели контактов есть ссылки на другие сервисы: чаты, карты, заказы и "
+"социальные сети. Сервис получает сведения о вас, только когда вы нажимаете "
+"его ссылку, и тогда действует его собственная политика конфиденциальности."
+
+#: includes/class-rpch-admin.php:45 includes/class-rpch-admin.php:65
+#: includes/class-rpch-admin.php:97 includes/class-rpch-block.php:48
+msgid "Contact Hub"
+msgstr "Contact Hub"
+
+#: includes/class-rpch-admin.php:54 includes/class-rpch-config.php:181
+#: includes/class-rpch-strings.php:133
+msgid "Branches"
+msgstr "Филиалы"
+
+#: includes/class-rpch-admin.php:55 includes/class-rpch-strings.php:95
+msgid "Channels"
+msgstr "Каналы"
+
+#: includes/class-rpch-admin.php:56 includes/class-rpch-strings.php:171
+msgid "Forms"
+msgstr "Формы"
+
+#: includes/class-rpch-admin.php:57 includes/class-rpch-strings.php:192
+msgid "Design"
+msgstr "Дизайн"
+
+#: includes/class-rpch-admin.php:58 includes/class-rpch-strings.php:228
+msgid "Ways to open"
+msgstr "Способы открытия"
+
+#: includes/class-rpch-admin.php:68
+msgid "A form does not work"
+msgstr "Одна из форм не работает"
+
+#: includes/class-rpch-admin.php:80
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/class-rpch-admin.php:99
+msgid "These screens need JavaScript."
+msgstr "Для этих экранов нужен JavaScript."
+
+#. translators: %d: page number
+#: includes/class-rpch-admin.php:148
+#, php-format
+msgid "Page %d"
+msgstr "Страница %d"
+
+#: includes/class-rpch-admin.php:198
+msgid "The settings did not arrive complete. Try again."
+msgstr "Настройки пришли не полностью. Попробуйте ещё раз."
+
+#: includes/class-rpch-admin.php:215
+msgid ""
+"These settings were changed somewhere else in the meantime. Reload this page "
+"and make your change again."
+msgstr ""
+"Эти настройки тем временем изменили в другом месте. Обновите страницу и "
+"внесите изменение снова."
+
+#: includes/class-rpch-admin.php:259
+msgid "You are not allowed to create pages."
+msgstr "У вас нет прав на создание страниц."
+
+#: includes/class-rpch-admin.php:263
+msgid "Locations"
+msgstr "Наши адреса"
+
+#: includes/class-rpch-admin.php:285 includes/class-rpch-strings.php:322
+msgid "Live preview"
+msgstr "Предпросмотр"
+
+#: includes/class-rpch-block.php:49
+msgid "Branches, opening hours and ways to get in touch."
+msgstr "Филиалы, часы работы и способы связи."
+
+#: includes/class-rpch-block.php:50 includes/class-rpch-strings.php:145
+msgid "Show"
+msgstr "Показывать"
+
+#: includes/class-rpch-block.php:51 includes/class-rpch-strings.php:152
+msgid "Branch"
+msgstr "Филиал"
+
+#: includes/class-rpch-block.php:52 includes/class-rpch-strings.php:266
+msgid "All branches"
+msgstr "Все филиалы"
+
+#: includes/class-rpch-block.php:53
+msgid "Visitors see your saved Contact Hub details here."
+msgstr "Здесь посетители видят данные, сохранённые в Contact Hub."
+
+#: includes/class-rpch-block.php:62
+msgid "Branches with hours and links"
+msgstr "Филиалы с часами и ссылками"
+
+#: includes/class-rpch-block.php:63 includes/class-rpch-block.php:209
+#: includes/class-rpch-config.php:202 includes/class-rpch-rankplus.php:411
+#: includes/class-rpch-strings.php:107
+msgid "Opening hours"
+msgstr "Часы работы"
+
+#: includes/class-rpch-block.php:64
+msgid "Ordering links"
+msgstr "Ссылки для заказа"
+
+#: includes/class-rpch-block.php:65
+msgid "Addresses and directions"
+msgstr "Адреса и маршруты"
+
+#: includes/class-rpch-block.php:66 includes/class-rpch-strings.php:160
+msgid "Social profiles"
+msgstr "Соцсети"
+
+#: includes/class-rpch-block.php:67 includes/class-rpch-strings.php:245
+msgid "A button that opens the panel"
+msgstr "Кнопка, которая открывает панель"
+
+#: includes/class-rpch-block.php:113 includes/class-rpch-rankplus.php:370
+#: includes/class-rpch-strings.php:207
+msgid "Contact us"
+msgstr "Связаться с нами"
+
+#: includes/class-rpch-block.php:183
+msgid "All contact options"
+msgstr "Все способы связи"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-config.php:152
+#: includes/class-rpch-config.php:155 includes/class-rpch-rankplus.php:404
+#: includes/class-rpch-strings.php:203
+msgid "Phone"
+msgstr "Телефон"
+
+#: includes/class-rpch-channels.php:22
+msgid "Call"
+msgstr "Позвонить"
+
+#: includes/class-rpch-channels.php:22 includes/class-rpch-channels.php:23
+#: includes/class-rpch-channels.php:25
+msgctxt "example phone number"
+msgid "(212) 555-0142"
+msgstr "+1 212-555-0142"
+
+#: includes/class-rpch-channels.php:24 includes/class-rpch-rankplus.php:409
+msgid "Email"
+msgstr "Эл. почта"
+
+#: includes/class-rpch-channels.php:25
+msgid "Text message"
+msgstr "СМС"
+
+#: includes/class-rpch-channels.php:36
+msgctxt "food delivery service"
+msgid "10bis"
+msgstr "10bis"
+
+#: includes/class-rpch-channels.php:37
+msgctxt "restaurant ordering service"
+msgid "Tabit"
+msgstr "Tabit"
+
+#: includes/class-rpch-channels.php:38
+msgctxt "table booking service"
+msgid "Ontopo"
+msgstr "Ontopo"
+
+#: includes/class-rpch-channels.php:39 includes/class-rpch-channels.php:48
+msgid "Your own link"
+msgstr "Своя ссылка"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:199
+msgid "Order online"
+msgstr "Заказать онлайн"
+
+#: includes/class-rpch-config.php:84 includes/class-rpch-config.php:201
+msgid "Book a table"
+msgstr "Забронировать столик"
+
+#: includes/class-rpch-config.php:110 includes/class-rpch-strings.php:158
+msgid "Directions"
+msgstr "Маршрут"
+
+#: includes/class-rpch-config.php:172
+msgid "Contact options"
+msgstr "Способы связи"
+
+#: includes/class-rpch-config.php:173 includes/class-rpch-strings.php:325
+msgid "Close"
+msgstr "Закрыть"
+
+#: includes/class-rpch-config.php:174 includes/class-rpch-strings.php:129
+msgid "Back"
+msgstr "Назад"
+
+#: includes/class-rpch-config.php:175
+msgid "Open contact options"
+msgstr "Открыть способы связи"
+
+#: includes/class-rpch-config.php:176
+msgid "Close contact options"
+msgstr "Закрыть способы связи"
+
+#: includes/class-rpch-config.php:177 includes/class-rpch-strings.php:284
+msgid "Contact"
+msgstr "Контакты"
+
+#: includes/class-rpch-config.php:178
+msgctxt "tab"
+msgid "Order"
+msgstr "Заказ"
+
+#: includes/class-rpch-config.php:179
+msgctxt "tab"
+msgid "Hours"
+msgstr "Часы"
+
+#: includes/class-rpch-config.php:180
+msgctxt "tab"
+msgid "Message"
+msgstr "Сообщение"
+
+#: includes/class-rpch-config.php:182
+msgid "Change branch"
+msgstr "Сменить филиал"
+
+#: includes/class-rpch-config.php:183
+msgid "Choose a branch"
+msgstr "Выберите филиал"
+
+#: includes/class-rpch-config.php:184
+msgid "Opening hours: which branch?"
+msgstr "Часы работы: какой филиал?"
+
+#: includes/class-rpch-config.php:185
+msgid "Order: which branch?"
+msgstr "Заказ: какой филиал?"
+
+#: includes/class-rpch-config.php:186
+msgid "Directions: which branch?"
+msgstr "Маршрут: какой филиал?"
+
+#: includes/class-rpch-config.php:187
+msgid "Message: which branch?"
+msgstr "Сообщение: какой филиал?"
+
+#: includes/class-rpch-config.php:188
+msgid "Search by city or street"
+msgstr "Поиск по городу или улице"
+
+#: includes/class-rpch-config.php:189
+msgid "Nearest to me"
+msgstr "Ближайший ко мне"
+
+#: includes/class-rpch-config.php:190
+msgid "Finding your location…"
+msgstr "Определяем ваше местоположение…"
+
+#: includes/class-rpch-config.php:191
+msgid "Your location stays in this browser. We do not save it."
+msgstr "Местоположение остаётся в этом браузере. Мы его не сохраняем."
+
+#: includes/class-rpch-config.php:192
+msgid "We could not get your location. Search or choose from the list."
+msgstr ""
+"Не удалось определить местоположение. Воспользуйтесь поиском или выберите из "
+"списка."
+
+#. translators: %s: what the visitor searched for
+#: includes/class-rpch-config.php:194
+#, php-format
+msgid "No branch matches “%s”."
+msgstr "По запросу «%s» филиалов нет."
+
+#: includes/class-rpch-config.php:195
+msgid "Show all branches"
+msgstr "Показать все филиалы"
+
+#. translators: %s: distance in kilometres
+#: includes/class-rpch-config.php:197
+#, php-format
+msgid "%s km"
+msgstr "%s км"
+
+#: includes/class-rpch-config.php:198
+msgid "Nearest"
+msgstr "Ближайший"
+
+#: includes/class-rpch-config.php:200
+msgid "Order or book"
+msgstr "Заказ и бронирование"
+
+#: includes/class-rpch-config.php:203
+msgid "Send a message"
+msgstr "Отправить сообщение"
+
+#: includes/class-rpch-config.php:204
+msgid "Write to us here"
+msgstr "Напишите нам здесь"
+
+#: includes/class-rpch-config.php:205
+msgid "Follow us"
+msgstr "Мы в соцсетях"
+
+#: includes/class-rpch-config.php:206 includes/class-rpch-rankplus.php:401
+msgid "Address"
+msgstr "Адрес"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:208
+#, php-format
+msgid "Hours are in local time. It is now %s there."
+msgstr "Часы указаны по местному времени. Сейчас там %s."
+
+#: includes/class-rpch-config.php:209
+msgid "Open now"
+msgstr "Сейчас открыто"
+
+#: includes/class-rpch-config.php:210
+msgid "Closing soon"
+msgstr "Скоро закрытие"
+
+#: includes/class-rpch-config.php:211 includes/class-rpch-hours.php:75
+#: includes/class-rpch-strings.php:44
+msgid "Closed"
+msgstr "Закрыто"
+
+#: includes/class-rpch-config.php:212
+msgid "24 hours a day"
+msgstr "Круглосуточно"
+
+#: includes/class-rpch-config.php:213 includes/class-rpch-hours.php:79
+#: includes/class-rpch-strings.php:45
+msgid "Open 24 hours"
+msgstr "Открыто 24 часа"
+
+#. translators: %s: a clock time. Follows "Closing soon".
+#: includes/class-rpch-config.php:215
+#, php-format
+msgid "at %s"
+msgstr "в %s"
+
+#. translators: %s: a clock time. Follows "Open now".
+#: includes/class-rpch-config.php:217
+#, php-format
+msgid "closes at %s"
+msgstr "закрытие в %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:219
+#, php-format
+msgid "closes %1$s at %2$s"
+msgstr "закрытие: %1$s, %2$s"
+
+#. translators: %s: a clock time. Follows "Closed".
+#: includes/class-rpch-config.php:221
+#, php-format
+msgid "opens at %s"
+msgstr "открытие в %s"
+
+#. translators: %s: a clock time
+#: includes/class-rpch-config.php:223
+#, php-format
+msgid "opens tomorrow at %s"
+msgstr "открытие завтра в %s"
+
+#. translators: 1: weekday, 2: clock time
+#: includes/class-rpch-config.php:225
+#, php-format
+msgid "opens %1$s at %2$s"
+msgstr "открытие: %1$s, %2$s"
+
+#. translators: 1: date, 2: clock time
+#: includes/class-rpch-config.php:227
+#, php-format
+msgid "opens on %1$s at %2$s"
+msgstr "открытие: %1$s, %2$s"
+
+#: includes/class-rpch-data.php:27
+msgid "Local business"
+msgstr "Местная компания"
+
+#: includes/class-rpch-data.php:28
+msgid "Restaurant"
+msgstr "Ресторан"
+
+#: includes/class-rpch-data.php:29
+msgid "Café"
+msgstr "Кафе"
+
+#: includes/class-rpch-data.php:30
+msgid "Bakery"
+msgstr "Пекарня"
+
+#: includes/class-rpch-data.php:31
+msgid "Bar or pub"
+msgstr "Бар или паб"
+
+#: includes/class-rpch-data.php:32
+msgid "Fast food"
+msgstr "Фастфуд"
+
+#: includes/class-rpch-data.php:33
+msgid "Ice cream shop"
+msgstr "Кафе-мороженое"
+
+#: includes/class-rpch-data.php:34
+msgid "Winery"
+msgstr "Винодельня"
+
+#: includes/class-rpch-data.php:35 includes/class-rpch-strings.php:205
+msgid "Store"
+msgstr "Магазин"
+
+#: includes/class-rpch-data.php:36
+msgid "Clothing store"
+msgstr "Магазин одежды"
+
+#: includes/class-rpch-data.php:37
+msgid "Shoe store"
+msgstr "Магазин обуви"
+
+#: includes/class-rpch-data.php:38
+msgid "Jewelry store"
+msgstr "Ювелирный магазин"
+
+#: includes/class-rpch-data.php:39
+msgid "Bookstore"
+msgstr "Книжный магазин"
+
+#: includes/class-rpch-data.php:40
+msgid "Toy store"
+msgstr "Магазин игрушек"
+
+#: includes/class-rpch-data.php:41
+msgid "Electronics store"
+msgstr "Магазин электроники"
+
+#: includes/class-rpch-data.php:42
+msgid "Furniture store"
+msgstr "Мебельный магазин"
+
+#: includes/class-rpch-data.php:43
+msgid "Home goods store"
+msgstr "Товары для дома"
+
+#: includes/class-rpch-data.php:44
+msgid "Hardware store"
+msgstr "Хозяйственный магазин"
+
+#: includes/class-rpch-data.php:45
+msgid "Sporting goods store"
+msgstr "Спортивный магазин"
+
+#: includes/class-rpch-data.php:46
+msgid "Pet store"
+msgstr "Зоомагазин"
+
+#: includes/class-rpch-data.php:47
+msgid "Florist"
+msgstr "Цветочный магазин"
+
+#: includes/class-rpch-data.php:48
+msgid "Grocery store"
+msgstr "Продуктовый магазин"
+
+#: includes/class-rpch-data.php:49
+msgid "Convenience store"
+msgstr "Магазин у дома"
+
+#: includes/class-rpch-data.php:50
+msgid "Beauty salon"
+msgstr "Салон красоты"
+
+#: includes/class-rpch-data.php:51
+msgid "Hair salon"
+msgstr "Парикмахерская"
+
+#: includes/class-rpch-data.php:52
+msgid "Nail salon"
+msgstr "Маникюрный салон"
+
+#: includes/class-rpch-data.php:53
+msgid "Spa"
+msgstr "Спа"
+
+#: includes/class-rpch-data.php:54
+msgid "Gym"
+msgstr "Фитнес-клуб"
+
+#: includes/class-rpch-data.php:55
+msgid "Dental clinic"
+msgstr "Стоматология"
+
+#: includes/class-rpch-data.php:56
+msgid "Medical clinic"
+msgstr "Медицинская клиника"
+
+#: includes/class-rpch-data.php:57
+msgid "Doctor"
+msgstr "Врач"
+
+#: includes/class-rpch-data.php:58
+msgid "Optician"
+msgstr "Оптика"
+
+#: includes/class-rpch-data.php:59
+msgid "Pharmacy"
+msgstr "Аптека"
+
+#: includes/class-rpch-data.php:60
+msgid "Auto repair shop"
+msgstr "Автосервис"
+
+#: includes/class-rpch-data.php:61
+msgid "Car dealer"
+msgstr "Автосалон"
+
+#: includes/class-rpch-data.php:62
+msgid "Car rental"
+msgstr "Прокат автомобилей"
+
+#: includes/class-rpch-data.php:63
+msgid "Gas station"
+msgstr "Заправка"
+
+#: includes/class-rpch-data.php:64
+msgid "Accountant"
+msgstr "Бухгалтер"
+
+#: includes/class-rpch-data.php:65
+msgid "Lawyer"
+msgstr "Адвокат"
+
+#: includes/class-rpch-data.php:66
+msgid "Insurance agency"
+msgstr "Страховое агентство"
+
+#: includes/class-rpch-data.php:67
+msgid "Real estate agency"
+msgstr "Агентство недвижимости"
+
+#: includes/class-rpch-data.php:68
+msgid "Travel agency"
+msgstr "Турагентство"
+
+#: includes/class-rpch-data.php:69
+msgid "Hotel"
+msgstr "Отель"
+
+#: includes/class-rpch-data.php:70
+msgid "Guest house"
+msgstr "Гостевой дом"
+
+#: includes/class-rpch-data.php:71
+msgid "Child care"
+msgstr "Детский сад"
+
+#: includes/class-rpch-data.php:72
+msgid "Electrician"
+msgstr "Электрик"
+
+#: includes/class-rpch-data.php:73
+msgid "Plumber"
+msgstr "Сантехник"
+
+#: includes/class-rpch-data.php:74
+msgid "Heating and cooling"
+msgstr "Отопление и кондиционирование"
+
+#: includes/class-rpch-data.php:75
+msgid "Building contractor"
+msgstr "Строительная компания"
+
+#: includes/class-rpch-data.php:76
+msgid "Locksmith"
+msgstr "Мастер по замкам"
+
+#: includes/class-rpch-data.php:77
+msgid "Moving company"
+msgstr "Компания по переездам"
+
+#: includes/class-rpch-data.php:78
+msgid "Laundry"
+msgstr "Прачечная"
+
+#: includes/class-rpch-data.php:79
+msgid "Self storage"
+msgstr "Аренда складов"
+
+#. translators: %d: form number
+#: includes/class-rpch-forms.php:84
+#, php-format
+msgid "Form %d"
+msgstr "Форма %d"
+
+#: includes/class-rpch-rankplus.php:424
+msgid "Contact and locations"
+msgstr "Контакты и адреса"
+
+#: includes/class-rpch-rankplus.php:452
+msgid ""
+"These details are shared with Contact Hub. A change here also updates your "
+"main branch there, and the other way around."
+msgstr ""
+"Эти данные общие с Contact Hub. Изменение здесь обновит и главный филиал "
+"там, и наоборот."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:18
+#, php-format
+msgid "Works. Will dial %s"
+msgstr "Работает. Наберёт %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:20
+#, php-format
+msgid "Works. Opens %s"
+msgstr "Работает. Откроет %s"
+
+#: includes/class-rpch-strings.php:21
+msgid "Short numbers work for calls only. Enter the full number."
+msgstr "Короткие номера подходят только для звонков. Введите полный номер."
+
+#. translators: 1: service name, 2: web address
+#: includes/class-rpch-strings.php:23
+#, php-format
+msgid "This link is not from %1$s. It should start with %2$s."
+msgstr "Это не ссылка %1$s. Она должна начинаться с %2$s."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:25
+#, php-format
+msgid "This is the %s home page. Paste the link to your own page."
+msgstr "Это главная страница %s. Вставьте ссылку на свою страницу."
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:27
+#, php-format
+msgid "This number looks too short or too long. Example: %s"
+msgstr "Номер слишком короткий или слишком длинный. Пример: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:29
+#, php-format
+msgid "This does not look right. Example: %s"
+msgstr "Похоже на ошибку. Пример: %s"
+
+#: includes/class-rpch-strings.php:30
+msgid "Test"
+msgstr "Проверить"
+
+#: includes/class-rpch-strings.php:31
+msgid "Remove"
+msgstr "Удалить"
+
+#: includes/class-rpch-strings.php:32
+msgid "Name of this number"
+msgstr "Название этого номера"
+
+#: includes/class-rpch-strings.php:33
+msgid "Reservations"
+msgstr "Бронирование"
+
+#: includes/class-rpch-strings.php:34
+msgid "Add another phone"
+msgstr "Добавить ещё телефон"
+
+#: includes/class-rpch-strings.php:35
+msgid "Button text"
+msgstr "Текст кнопки"
+
+#: includes/class-rpch-strings.php:36
+msgid "Add a service…"
+msgstr "Добавить сервис…"
+
+#: includes/class-rpch-strings.php:37
+msgid "Order here"
+msgstr "Заказать здесь"
+
+#: includes/class-rpch-strings.php:38
+msgid "Opens at"
+msgstr "Открытие в"
+
+#: includes/class-rpch-strings.php:39
+msgid "Closes at"
+msgstr "Закрытие в"
+
+#: includes/class-rpch-strings.php:40
+msgid "next day"
+msgstr "на следующий день"
+
+#: includes/class-rpch-strings.php:41
+msgid "Remove these hours"
+msgstr "Удалить эти часы"
+
+#. translators: %s: weekday
+#: includes/class-rpch-strings.php:43
+#, php-format
+msgid "Open on %s"
+msgstr "Открыто: %s"
+
+#: includes/class-rpch-strings.php:46
+msgid "Set hours"
+msgstr "Указать часы"
+
+#: includes/class-rpch-strings.php:47
+msgid "Add hours"
+msgstr "Добавить часы"
+
+#: includes/class-rpch-strings.php:48
+msgid "24 hours"
+msgstr "24 часа"
+
+#: includes/class-rpch-strings.php:49
+msgid "Copy to…"
+msgstr "Копировать в…"
+
+#: includes/class-rpch-strings.php:50
+msgid "Use the same hours on"
+msgstr "Те же часы в дни"
+
+#: includes/class-rpch-strings.php:51
+msgid "Copy hours"
+msgstr "Копировать часы"
+
+#: includes/class-rpch-strings.php:52
+msgid "Hours copied."
+msgstr "Часы скопированы."
+
+#: includes/class-rpch-strings.php:53
+msgid ""
+"Type 7, 730 or 07:30. A closing time earlier than the opening time means the "
+"next day."
+msgstr ""
+"Введите 7, 730 или 07:30. Если закрытие раньше открытия, это уже следующий "
+"день."
+
+#: includes/class-rpch-strings.php:54
+msgid "Date"
+msgstr "Дата"
+
+#: includes/class-rpch-strings.php:55
+msgid "Until (optional)"
+msgstr "До (необязательно)"
+
+#: includes/class-rpch-strings.php:56
+msgid "Name"
+msgstr "Название"
+
+#: includes/class-rpch-strings.php:57
+msgid "Holiday"
+msgstr "Праздник"
+
+#: includes/class-rpch-strings.php:58
+msgid "Set as closed"
+msgstr "Отметить как закрыто"
+
+#: includes/class-rpch-strings.php:59
+msgid "Remove date"
+msgstr "Удалить дату"
+
+#: includes/class-rpch-strings.php:60
+msgid "Add a date"
+msgstr "Добавить дату"
+
+#: includes/class-rpch-strings.php:61
+msgid "Send a message (form)"
+msgstr "Отправить сообщение (форма)"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:63
+#, php-format
+msgid "Move %s earlier"
+msgstr "Сдвинуть раньше: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:65
+#, php-format
+msgid "Move %s later"
+msgstr "Сдвинуть позже: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:67
+#, php-format
+msgid "Remove %s"
+msgstr "Удалить: %s"
+
+#: includes/class-rpch-strings.php:68
+msgid "Add a main button…"
+msgstr "Добавить главную кнопку…"
+
+#: includes/class-rpch-strings.php:69
+msgid "Show “Powered by Rank+” at the bottom of the panel?"
+msgstr "Показывать «Powered by Rank+» внизу панели?"
+
+#: includes/class-rpch-strings.php:70
+msgid ""
+"It is a small text link to our site. The plugin works the same either way."
+msgstr ""
+"Это маленькая текстовая ссылка на наш сайт. Плагин работает одинаково в "
+"обоих случаях."
+
+#: includes/class-rpch-strings.php:71
+msgid "Yes, show it"
+msgstr "Да, показывать"
+
+#: includes/class-rpch-strings.php:72
+msgid "No, leave it out"
+msgstr "Нет, не нужно"
+
+#: includes/class-rpch-strings.php:73
+msgid "Floating button on computers"
+msgstr "Плавающая кнопка на компьютерах"
+
+#: includes/class-rpch-strings.php:74
+msgid "Stays in the corner of every page."
+msgstr "Остаётся в углу каждой страницы."
+
+#: includes/class-rpch-strings.php:75
+msgid "Floating button on phones"
+msgstr "Плавающая кнопка на телефонах"
+
+#: includes/class-rpch-strings.php:76
+msgid "Has its own height setting."
+msgstr "Высота настраивается отдельно."
+
+#: includes/class-rpch-strings.php:77
+msgid "Links and menu items"
+msgstr "Ссылки и пункты меню"
+
+#: includes/class-rpch-strings.php:78
+msgid ""
+"Any link to #contact-hub opens the panel, with or without the floating "
+"button."
+msgstr ""
+"Любая ссылка на #contact-hub открывает панель, с плавающей кнопкой или без "
+"неё."
+
+#: includes/class-rpch-strings.php:79
+msgid "On the page"
+msgstr "На странице"
+
+#: includes/class-rpch-strings.php:80
+msgid ""
+"A block and a shortcode show branches or hours as ordinary page content."
+msgstr ""
+"Блок и шорткод показывают филиалы или часы как обычное содержимое страницы."
+
+#: includes/class-rpch-strings.php:81
+msgid "Same as the business"
+msgstr "Как у компании"
+
+#: includes/class-rpch-strings.php:82
+msgid "No form here"
+msgstr "Здесь без формы"
+
+#: includes/class-rpch-strings.php:83
+msgid "No form"
+msgstr "Без формы"
+
+#: includes/class-rpch-strings.php:84
+msgid "Another form, by shortcode"
+msgstr "Другая форма, по шорткоду"
+
+#: includes/class-rpch-strings.php:85
+msgid "Form"
+msgstr "Форма"
+
+#: includes/class-rpch-strings.php:86
+msgid "A form that no longer exists"
+msgstr "Форма, которой больше нет"
+
+#: includes/class-rpch-strings.php:87
+msgid "Shortcode"
+msgstr "Шорткод"
+
+#: includes/class-rpch-strings.php:88
+msgid "New branch"
+msgstr "Новый филиал"
+
+#: includes/class-rpch-strings.php:89
+msgid "None"
+msgstr "Нет"
+
+#: includes/class-rpch-strings.php:90
+msgid "A page that no longer exists"
+msgstr "Страница, которой больше нет"
+
+#: includes/class-rpch-strings.php:91
+msgid "Street and number"
+msgstr "Улица и дом"
+
+#: includes/class-rpch-strings.php:92
+msgid "City"
+msgstr "Город"
+
+#: includes/class-rpch-strings.php:93
+msgid "Postal code"
+msgstr "Почтовый индекс"
+
+#: includes/class-rpch-strings.php:94
+msgid "Your business"
+msgstr "Ваша компания"
+
+#: includes/class-rpch-strings.php:96
+msgid "How to open it"
+msgstr "Как открывать"
+
+#: includes/class-rpch-strings.php:97
+msgid "Done"
+msgstr "Готово"
+
+#: includes/class-rpch-strings.php:98
+msgid "Check your business details"
+msgstr "Проверьте данные компании"
+
+#: includes/class-rpch-strings.php:99
+msgid "This is your first branch. You can add more later."
+msgstr "Это ваш первый филиал. Другие можно добавить позже."
+
+#: includes/class-rpch-strings.php:100
+msgid "Filled in from Rank+"
+msgstr "Заполнено из Rank+"
+
+#: includes/class-rpch-strings.php:101
+msgid "Filled in from WooCommerce"
+msgstr "Заполнено из WooCommerce"
+
+#: includes/class-rpch-strings.php:102
+msgid ""
+"We copied what you already gave there. Change anything that is out of date."
+msgstr ""
+"Мы скопировали то, что вы уже указали там. Исправьте всё, что устарело."
+
+#: includes/class-rpch-strings.php:103
+msgid "Business name"
+msgstr "Название компании"
+
+#: includes/class-rpch-strings.php:104
+msgid "Country"
+msgstr "Страна"
+
+#: includes/class-rpch-strings.php:105
+msgid "Choose a country"
+msgstr "Выберите страну"
+
+#: includes/class-rpch-strings.php:106
+msgid "Used to read local phone numbers."
+msgstr "Нужна, чтобы правильно читать местные номера."
+
+#: includes/class-rpch-strings.php:108
+msgid "Set one day, then copy it to the others."
+msgstr "Настройте один день и скопируйте его в остальные."
+
+#: includes/class-rpch-strings.php:109
+msgid "Paste your links and numbers"
+msgstr "Вставьте свои ссылки и номера"
+
+#: includes/class-rpch-strings.php:110
+msgid "Add what you have and skip the rest. Empty channels never show."
+msgstr ""
+"Добавьте то, что есть, остальное пропустите. Пустые каналы не показываются."
+
+#: includes/class-rpch-strings.php:111
+msgid "Ordering and booking"
+msgstr "Заказ и бронирование"
+
+#: includes/class-rpch-strings.php:112
+msgid "Contact form"
+msgstr "Контактная форма"
+
+#: includes/class-rpch-strings.php:113
+msgid "Use a form you already have. It opens inside the panel."
+msgstr ""
+"Используйте форму, которая у вас уже есть. Она откроется внутри панели."
+
+#: includes/class-rpch-strings.php:114
+msgid "Main buttons"
+msgstr "Главные кнопки"
+
+#: includes/class-rpch-strings.php:115
+msgid "Up to four, shown first in this order."
+msgstr "До четырёх, показываются первыми в этом порядке."
+
+#: includes/class-rpch-strings.php:116
+msgid "Choose how visitors open it"
+msgstr "Выберите, как посетители её открывают"
+
+#: includes/class-rpch-strings.php:117
+msgid "Turn on as many as you like."
+msgstr "Включите сколько угодно вариантов."
+
+#: includes/class-rpch-strings.php:118
+msgid "One more choice"
+msgstr "Ещё один выбор"
+
+#: includes/class-rpch-strings.php:119
+msgid "Your contact hub is ready"
+msgstr "Contact Hub готов"
+
+#: includes/class-rpch-strings.php:120
+msgid "It is on your site now. Here is what you can do next."
+msgstr "Он уже на вашем сайте. Вот что можно сделать дальше."
+
+#: includes/class-rpch-strings.php:121
+msgid "Add it to your menu"
+msgstr "Добавьте его в меню"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:123
+#, php-format
+msgid "In Appearance, Menus, add a custom link with this address: %s"
+msgstr ""
+"В разделе «Внешний вид», «Меню» добавьте произвольную ссылку с адресом: %s"
+
+#: includes/class-rpch-strings.php:124
+msgid "Create a Locations page"
+msgstr "Создайте страницу с адресами"
+
+#: includes/class-rpch-strings.php:125
+msgid ""
+"A page with every branch, its address and hours. A visible page is clearer "
+"for search engines than a closed panel. We save it as a draft for you to "
+"check."
+msgstr ""
+"Страница со всеми филиалами, адресами и часами. Видимая страница понятнее "
+"поисковым системам, чем закрытая панель. Мы сохраним её как черновик, чтобы "
+"вы проверили."
+
+#: includes/class-rpch-strings.php:126
+msgid "Add your other branches"
+msgstr "Добавьте остальные филиалы"
+
+#: includes/class-rpch-strings.php:127
+msgid "Duplicate the first one and change what is different."
+msgstr "Скопируйте первый и измените то, что отличается."
+
+#: includes/class-rpch-strings.php:128
+msgid "Open branches"
+msgstr "Открыть филиалы"
+
+#: includes/class-rpch-strings.php:130
+msgid "Finish and show it on the site"
+msgstr "Завершить и показать на сайте"
+
+#: includes/class-rpch-strings.php:131
+msgid "Continue"
+msgstr "Продолжить"
+
+#: includes/class-rpch-strings.php:132
+msgid "See it on your site"
+msgstr "Посмотреть на сайте"
+
+#: includes/class-rpch-strings.php:134
+msgid "The order here is the order visitors see."
+msgstr "Посетители видят филиалы в этом же порядке."
+
+#: includes/class-rpch-strings.php:135
+msgid "Add branch"
+msgstr "Добавить филиал"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:137
+#, php-format
+msgid "Move %s up"
+msgstr "Выше: %s"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:139
+#, php-format
+msgid "Move %s down"
+msgstr "Ниже: %s"
+
+#: includes/class-rpch-strings.php:140
+msgid "Main"
+msgstr "Главный"
+
+#: includes/class-rpch-strings.php:141
+msgid "Hidden"
+msgstr "Скрыт"
+
+#: includes/class-rpch-strings.php:142
+msgid "No address yet"
+msgstr "Адреса пока нет"
+
+#: includes/class-rpch-strings.php:143
+msgid "Edit"
+msgstr "Изменить"
+
+#: includes/class-rpch-strings.php:144
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: includes/class-rpch-strings.php:146
+msgid "Hide"
+msgstr "Скрыть"
+
+#: includes/class-rpch-strings.php:147
+msgid "Shared by all branches."
+msgstr "Общее для всех филиалов."
+
+#: includes/class-rpch-strings.php:148
+msgid "Move your settings"
+msgstr "Перенос настроек"
+
+#: includes/class-rpch-strings.php:149
+msgid "Take everything to another site, or keep a copy."
+msgstr "Перенесите всё на другой сайт или сохраните копию."
+
+#: includes/class-rpch-strings.php:150
+msgid "Export settings"
+msgstr "Экспорт настроек"
+
+#: includes/class-rpch-strings.php:151
+msgid "Import settings"
+msgstr "Импорт настроек"
+
+#: includes/class-rpch-strings.php:153
+msgid "Paste a link or a number. We check it as you type."
+msgstr "Вставьте ссылку или номер. Мы проверяем их по мере ввода."
+
+#: includes/class-rpch-strings.php:154
+msgid ""
+"Up to four large buttons at the top. While you are closed, WhatsApp or the "
+"form moves ahead of the phone."
+msgstr ""
+"До четырёх больших кнопок вверху. Когда вы закрыты, WhatsApp или форма "
+"встают перед телефоном."
+
+#: includes/class-rpch-strings.php:155
+msgid "Talk to you"
+msgstr "Поговорить с вами"
+
+#: includes/class-rpch-strings.php:156
+msgid "WhatsApp message to start with"
+msgstr "Первое сообщение в WhatsApp"
+
+#: includes/class-rpch-strings.php:157
+msgid "Visitors can change it before sending."
+msgstr "Посетители могут изменить его перед отправкой."
+
+#: includes/class-rpch-strings.php:159
+msgid "Built from the branch address. Nothing to paste."
+msgstr "Строится по адресу филиала. Ничего вставлять не нужно."
+
+#: includes/class-rpch-strings.php:161
+msgid "Other official profiles"
+msgstr "Другие официальные профили"
+
+#: includes/class-rpch-strings.php:162
+msgid ""
+"One address per line. Visitors do not see these; they tell search engines "
+"that the profiles are yours."
+msgstr ""
+"По одному адресу в строке. Посетители их не видят; они сообщают поисковым "
+"системам, что это ваши профили."
+
+#: includes/class-rpch-strings.php:163
+msgid "Its form plugin is not active."
+msgstr "Плагин этой формы не активен."
+
+#: includes/class-rpch-strings.php:164
+msgid "The form was deleted or is not published."
+msgstr "Форма удалена или не опубликована."
+
+#: includes/class-rpch-strings.php:165
+msgid "No active plugin answers to its shortcode."
+msgstr "Ни один активный плагин не обрабатывает её шорткод."
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:167
+#, php-format
+msgid "%s has no working form"
+msgstr "Нет работающей формы: %s"
+
+#: includes/class-rpch-strings.php:168
+msgid "The default form does not work"
+msgstr "Форма по умолчанию не работает"
+
+#: includes/class-rpch-strings.php:169
+msgid "Visitors do not see a form there until you choose another."
+msgstr "Посетители не увидят там форму, пока вы не выберете другую."
+
+#: includes/class-rpch-strings.php:170
+msgid "Choose a form"
+msgstr "Выбрать форму"
+
+#: includes/class-rpch-strings.php:172
+msgid ""
+"Use a form you already have. It opens inside the panel and keeps its own "
+"validation, spam protection and messages."
+msgstr ""
+"Используйте форму, которая у вас уже есть. Она открывается внутри панели и "
+"сохраняет свои проверки, защиту от спама и сообщения."
+
+#: includes/class-rpch-strings.php:173
+msgid "Default form"
+msgstr "Форма по умолчанию"
+
+#: includes/class-rpch-strings.php:174
+msgid "Used by every branch that does not have its own."
+msgstr "Для всех филиалов, у которых нет своей."
+
+#: includes/class-rpch-strings.php:175
+msgid "Form plugins on this site"
+msgstr "Плагины форм на этом сайте"
+
+#: includes/class-rpch-strings.php:176
+msgid "1 form"
+msgstr "1 форма"
+
+#. translators: %s: number of forms
+#: includes/class-rpch-strings.php:178
+#, php-format
+msgid "%s forms"
+msgstr "Форм: %s"
+
+#: includes/class-rpch-strings.php:179
+msgid "No form plugin found"
+msgstr "Плагин форм не найден"
+
+#: includes/class-rpch-strings.php:180
+msgid "Install any of the plugins below, or use a shortcode."
+msgstr "Установите один из плагинов ниже или используйте шорткод."
+
+#. translators: %s: list of form plugins
+#: includes/class-rpch-strings.php:182
+#, php-format
+msgid "Supported: %s"
+msgstr "Поддерживаются: %s"
+
+#: includes/class-rpch-strings.php:183
+msgid ""
+"A form plugin loads its own files on every page where the panel is, as it "
+"does on a page with its form."
+msgstr ""
+"Плагин форм загружает свои файлы на каждой странице с панелью, как и на "
+"странице со своей формой."
+
+#: includes/class-rpch-strings.php:184
+msgid "Using an Elementor form"
+msgstr "Форма из Elementor"
+
+#: includes/class-rpch-strings.php:185
+msgid ""
+"The Form widget is part of Elementor Pro. Save a section that holds your "
+"form as a template, and it will appear in the list above."
+msgstr ""
+"Виджет «Форма» входит в Elementor Pro. Сохраните секцию с формой как шаблон, "
+"и она появится в списке выше."
+
+#: includes/class-rpch-strings.php:186
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the left of this site."
+msgstr ""
+"В автоматическом режиме она напротив кнопки доступности, которая на этом "
+"сайте слева."
+
+#: includes/class-rpch-strings.php:187
+msgid ""
+"Automatic keeps it on the opposite side from the accessibility button, which "
+"is on the right of this site."
+msgstr ""
+"В автоматическом режиме она напротив кнопки доступности, которая на этом "
+"сайте справа."
+
+#: includes/class-rpch-strings.php:188
+msgid "Automatic puts it on the right."
+msgstr "В автоматическом режиме она справа."
+
+#: includes/class-rpch-strings.php:189
+msgid "White text reads well on this color."
+msgstr "Белый текст хорошо читается на этом цвете."
+
+#: includes/class-rpch-strings.php:190
+msgid "This color is light, so we use dark text on it."
+msgstr "Этот цвет светлый, поэтому текст на нём тёмный."
+
+#: includes/class-rpch-strings.php:191
+msgid "Links on white use a darker shade of it."
+msgstr "Ссылки на белом используют более тёмный оттенок."
+
+#: includes/class-rpch-strings.php:193
+msgid "The panel uses your site’s own font."
+msgstr "Панель использует шрифт вашего сайта."
+
+#: includes/class-rpch-strings.php:194
+msgid "Color"
+msgstr "Цвет"
+
+#: includes/class-rpch-strings.php:195
+msgid "Your own color"
+msgstr "Свой цвет"
+
+#: includes/class-rpch-strings.php:196
+msgid "Floating button"
+msgstr "Плавающая кнопка"
+
+#: includes/class-rpch-strings.php:197
+msgid "Shape"
+msgstr "Форма кнопки"
+
+#: includes/class-rpch-strings.php:198
+msgid "With text"
+msgstr "С текстом"
+
+#: includes/class-rpch-strings.php:199
+msgid "Circle"
+msgstr "Круг"
+
+#: includes/class-rpch-strings.php:200
+msgid "Square"
+msgstr "Квадрат"
+
+#: includes/class-rpch-strings.php:201
+msgid "Icon"
+msgstr "Значок"
+
+#: includes/class-rpch-strings.php:202
+msgid "Chat"
+msgstr "Чат"
+
+#: includes/class-rpch-strings.php:204
+msgid "Pin"
+msgstr "Метка"
+
+#: includes/class-rpch-strings.php:206
+msgid "Text"
+msgstr "Текст"
+
+#: includes/class-rpch-strings.php:208
+msgid "Without text the button is a circle."
+msgstr "Без текста кнопка круглая."
+
+#: includes/class-rpch-strings.php:209
+msgid "Read aloud by screen readers in this shape."
+msgstr "В этом варианте текст зачитывают программы чтения с экрана."
+
+#: includes/class-rpch-strings.php:210
+msgid "Size"
+msgstr "Размер"
+
+#: includes/class-rpch-strings.php:211
+msgid "Small"
+msgstr "Маленький"
+
+#: includes/class-rpch-strings.php:212
+msgid "Medium"
+msgstr "Средний"
+
+#: includes/class-rpch-strings.php:213
+msgid "Large"
+msgstr "Большой"
+
+#: includes/class-rpch-strings.php:214
+msgid "Side"
+msgstr "Сторона"
+
+#: includes/class-rpch-strings.php:215
+msgid "Automatic"
+msgstr "Автоматически"
+
+#: includes/class-rpch-strings.php:216
+msgid "Left"
+msgstr "Слева"
+
+#: includes/class-rpch-strings.php:217
+msgid "Right"
+msgstr "Справа"
+
+#: includes/class-rpch-strings.php:218
+msgid "Distance from the bottom, computers"
+msgstr "Отступ снизу, компьютеры"
+
+#: includes/class-rpch-strings.php:219
+msgid "Distance from the bottom, phones"
+msgstr "Отступ снизу, телефоны"
+
+#: includes/class-rpch-strings.php:220
+msgid "Light or dark"
+msgstr "Светлая или тёмная"
+
+#: includes/class-rpch-strings.php:221
+msgid "Automatic follows each visitor’s device."
+msgstr "Автоматически: как на устройстве посетителя."
+
+#: includes/class-rpch-strings.php:222
+msgid "Light"
+msgstr "Светлая"
+
+#: includes/class-rpch-strings.php:223
+msgid "Dark"
+msgstr "Тёмная"
+
+#: includes/class-rpch-strings.php:224
+msgid "Credit"
+msgstr "Ссылка на нас"
+
+#: includes/class-rpch-strings.php:225
+msgid "The whole panel"
+msgstr "Вся панель"
+
+#: includes/class-rpch-strings.php:226
+msgid "The contact form"
+msgstr "Контактная форма"
+
+#: includes/class-rpch-strings.php:227
+msgid "The list of branches"
+msgstr "Список филиалов"
+
+#: includes/class-rpch-strings.php:229
+msgid "Use one or all of them. Each works on its own."
+msgstr "Используйте один или все. Каждый работает сам по себе."
+
+#: includes/class-rpch-strings.php:230
+msgid "Links you can use anywhere"
+msgstr "Ссылки для любого места"
+
+#: includes/class-rpch-strings.php:231
+msgid ""
+"Put one of these in a menu, a button or an image. Add it to the end of a "
+"page address for ads, emails and QR codes."
+msgstr ""
+"Поставьте одну из них в меню, на кнопку или картинку. Добавьте её в конец "
+"адреса страницы для рекламы, писем и QR-кодов."
+
+#: includes/class-rpch-strings.php:232
+msgid "Straight to one branch"
+msgstr "Сразу к одному филиалу"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:234
+#, php-format
+msgid ""
+"Add -hours, -order, -navigate or -form to open that part, for example %s"
+msgstr ""
+"Добавьте -hours, -order, -navigate или -form, чтобы открыть нужную часть, "
+"например %s"
+
+#: includes/class-rpch-strings.php:235
+msgid "Where to put a link"
+msgstr "Куда поставить ссылку"
+
+#: includes/class-rpch-strings.php:236
+msgid "WordPress menu"
+msgstr "Меню WordPress"
+
+#: includes/class-rpch-strings.php:237
+msgid "Appearance, Menus, Custom Links. Paste the link as the URL."
+msgstr ""
+"«Внешний вид», «Меню», «Произвольные ссылки». Вставьте ссылку в поле URL."
+
+#: includes/class-rpch-strings.php:238
+msgid "Block editor button"
+msgstr "Кнопка в редакторе блоков"
+
+#: includes/class-rpch-strings.php:239
+msgid "Select the button, choose Link and paste."
+msgstr "Выделите кнопку, выберите «Ссылка» и вставьте."
+
+#: includes/class-rpch-strings.php:240
+msgid "Select the button or image and paste it in the Link field."
+msgstr "Выделите кнопку или картинку и вставьте в поле ссылки."
+
+#: includes/class-rpch-strings.php:241
+msgid "Show it on a page"
+msgstr "Показать на странице"
+
+#: includes/class-rpch-strings.php:242
+msgid ""
+"In the block editor, search for “Contact Hub”. Elsewhere, use a shortcode."
+msgstr ""
+"В редакторе блоков найдите Contact Hub. В других местах используйте шорткод."
+
+#: includes/class-rpch-strings.php:243
+msgid "All branches with hours"
+msgstr "Все филиалы с часами"
+
+#: includes/class-rpch-strings.php:244
+msgid "Hours of one branch"
+msgstr "Часы одного филиала"
+
+#: includes/class-rpch-strings.php:246
+msgid "Pages with the floating button"
+msgstr "Страницы с плавающей кнопкой"
+
+#: includes/class-rpch-strings.php:247
+msgid "Links keep working on every page."
+msgstr "Ссылки работают на всех страницах."
+
+#: includes/class-rpch-strings.php:248
+msgid "All pages"
+msgstr "Все страницы"
+
+#: includes/class-rpch-strings.php:249
+msgid "Only on some"
+msgstr "Только на некоторых"
+
+#: includes/class-rpch-strings.php:250
+msgid "All except some"
+msgstr "На всех, кроме некоторых"
+
+#: includes/class-rpch-strings.php:251
+msgid "Add a page…"
+msgstr "Добавить страницу…"
+
+#: includes/class-rpch-strings.php:252
+msgid "Copy"
+msgstr "Копировать"
+
+#: includes/class-rpch-strings.php:253
+msgid "Draft created. Open it"
+msgstr "Черновик создан. Открыть"
+
+#: includes/class-rpch-strings.php:254
+msgid "The draft is saved under Pages."
+msgstr "Черновик сохранён в разделе «Страницы»."
+
+#: includes/class-rpch-strings.php:255
+msgid "Logo"
+msgstr "Логотип"
+
+#: includes/class-rpch-strings.php:256
+msgid "Choose an image"
+msgstr "Выбрать изображение"
+
+#: includes/class-rpch-strings.php:257
+msgid ""
+"Google asks for an address, so this branch is left out of the structured "
+"data until you add one."
+msgstr ""
+"Google требует адрес, поэтому этот филиал не попадёт в структурированные "
+"данные, пока вы его не добавите."
+
+#: includes/class-rpch-strings.php:258
+msgid "Included"
+msgstr "Включено"
+
+#: includes/class-rpch-strings.php:259
+msgid "name"
+msgstr "название"
+
+#: includes/class-rpch-strings.php:260
+msgid "address"
+msgstr "адрес"
+
+#: includes/class-rpch-strings.php:261
+msgid "phone"
+msgstr "телефон"
+
+#: includes/class-rpch-strings.php:262
+msgid "email"
+msgstr "эл. почта"
+
+#: includes/class-rpch-strings.php:263
+msgid "map location"
+msgstr "место на карте"
+
+#: includes/class-rpch-strings.php:264
+msgid "opening hours"
+msgstr "часы работы"
+
+#: includes/class-rpch-strings.php:265
+msgid "special dates"
+msgstr "особые даты"
+
+#: includes/class-rpch-strings.php:267
+msgid "Delete branch"
+msgstr "Удалить филиал"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:269
+#, php-format
+msgid "Delete %s? This cannot be undone after you save."
+msgstr "Удалить %s? После сохранения это нельзя отменить."
+
+#: includes/class-rpch-strings.php:270
+msgid "These details are shared with Rank+"
+msgstr "Эти данные общие с Rank+"
+
+#: includes/class-rpch-strings.php:271
+msgid ""
+"This is your main branch. If you change its phone, email or address here or "
+"in Rank+ under AI agents, both are updated."
+msgstr ""
+"Это ваш главный филиал. Если изменить телефон, почту или адрес здесь или в "
+"Rank+ в разделе «ИИ-агенты», обновятся оба."
+
+#: includes/class-rpch-strings.php:272
+msgid "Details"
+msgstr "Данные"
+
+#: includes/class-rpch-strings.php:273
+msgid "Branch name"
+msgstr "Название филиала"
+
+#: includes/class-rpch-strings.php:274
+msgid "Name in links"
+msgstr "Имя в ссылках"
+
+#: includes/class-rpch-strings.php:275
+msgid "Region or state"
+msgstr "Область или регион"
+
+#: includes/class-rpch-strings.php:276
+msgid "Latitude"
+msgstr "Широта"
+
+#: includes/class-rpch-strings.php:277
+msgid ""
+"In Google Maps, right-click the place, copy both numbers and paste them here."
+msgstr ""
+"В Google Картах щёлкните место правой кнопкой, скопируйте оба числа и "
+"вставьте их сюда."
+
+#: includes/class-rpch-strings.php:278
+msgid "Longitude"
+msgstr "Долгота"
+
+#: includes/class-rpch-strings.php:279
+msgid "Used for directions and “Nearest to me”."
+msgstr "Для маршрутов и «Ближайший ко мне»."
+
+#: includes/class-rpch-strings.php:280
+msgid "Time zone"
+msgstr "Часовой пояс"
+
+#: includes/class-rpch-strings.php:281
+msgid "“Open now” follows this clock, not the visitor’s."
+msgstr "«Сейчас открыто» считается по этим часам, а не по часам посетителя."
+
+#: includes/class-rpch-strings.php:282
+msgid "Main branch"
+msgstr "Главный филиал"
+
+#: includes/class-rpch-strings.php:283
+msgid "Make this the main branch"
+msgstr "Сделать главным"
+
+#: includes/class-rpch-strings.php:285
+msgid "Leave empty to use the message of the business."
+msgstr "Оставьте пустым, чтобы использовать сообщение компании."
+
+#: includes/class-rpch-strings.php:286
+msgid "Holidays and special dates"
+msgstr "Праздники и особые даты"
+
+#: includes/class-rpch-strings.php:287
+msgid "These replace the weekly hours on that date."
+msgstr "В эту дату они заменяют обычные часы."
+
+#: includes/class-rpch-strings.php:288
+msgid "Good to know"
+msgstr "Полезно знать"
+
+#: includes/class-rpch-strings.php:289
+msgid "Parking, entrance, kosher certificate and so on."
+msgstr "Парковка, вход, сертификат кошерности и так далее."
+
+#: includes/class-rpch-strings.php:290
+msgid "Note"
+msgstr "Примечание"
+
+#: includes/class-rpch-strings.php:291
+msgid "Parking"
+msgstr "Парковка"
+
+#: includes/class-rpch-strings.php:292
+msgid "Entrance"
+msgstr "Вход"
+
+#: includes/class-rpch-strings.php:293
+msgid "Check mark"
+msgstr "Галочка"
+
+#: includes/class-rpch-strings.php:294
+msgid "Add a note"
+msgstr "Добавить примечание"
+
+#: includes/class-rpch-strings.php:295
+msgid "Form and page"
+msgstr "Форма и страница"
+
+#: includes/class-rpch-strings.php:296
+msgid "This branch’s page"
+msgstr "Страница этого филиала"
+
+#: includes/class-rpch-strings.php:297
+msgid "Optional."
+msgstr "Необязательно."
+
+#: includes/class-rpch-strings.php:298
+msgid "What search engines and assistants can read"
+msgstr "Что могут прочитать поисковые системы и помощники"
+
+#: includes/class-rpch-strings.php:299
+msgid "The same details visitors see, in a form that is clear to machines too."
+msgstr "Те же данные, что видят посетители, но в виде, понятном и машинам."
+
+#: includes/class-rpch-strings.php:300
+msgid "Kind of business"
+msgstr "Вид деятельности"
+
+#. translators: %s: branch name
+#: includes/class-rpch-strings.php:302
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (копия)"
+
+#: includes/class-rpch-strings.php:303
+msgid "Saved. The changes are on your site."
+msgstr "Сохранено. Изменения уже на сайте."
+
+#: includes/class-rpch-strings.php:304
+msgid "That did not work. Check your connection and try again."
+msgstr "Не получилось. Проверьте соединение и попробуйте ещё раз."
+
+#: includes/class-rpch-strings.php:305
+msgid "This is not a Contact Hub settings file."
+msgstr "Это не файл настроек Contact Hub."
+
+#: includes/class-rpch-strings.php:306
+msgid "Replace the current settings with this file?"
+msgstr "Заменить текущие настройки этим файлом?"
+
+#. translators: %s: list of branch names
+#: includes/class-rpch-strings.php:308
+#, php-format
+msgid "Branches in the file: %s."
+msgstr "Филиалы в файле: %s."
+
+#: includes/class-rpch-strings.php:309
+msgid "Shortcodes in the file"
+msgstr "Шорткоды в файле"
+
+#: includes/class-rpch-strings.php:310
+msgid "Go on only if you know them."
+msgstr "Продолжайте, только если они вам знакомы."
+
+#: includes/class-rpch-strings.php:311
+msgid "It comes from another site, so choose the logo, forms and pages again."
+msgstr ""
+"Файл с другого сайта, поэтому выберите логотип, формы и страницы заново."
+
+#: includes/class-rpch-strings.php:312
+msgid "Nothing changes on your site until you press Save."
+msgstr "На сайте ничего не изменится, пока вы не нажмёте «Сохранить»."
+
+#: includes/class-rpch-strings.php:313
+msgid "Replace"
+msgstr "Заменить"
+
+#: includes/class-rpch-strings.php:314
+msgid "Cancel"
+msgstr "Отмена"
+
+#. translators: %s: a name, number or address
+#: includes/class-rpch-strings.php:316
+#, php-format
+msgid "Copied: %s"
+msgstr "Скопировано: %s"
+
+#: includes/class-rpch-strings.php:317
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: includes/class-rpch-strings.php:318
+msgid "Saving…"
+msgstr "Сохраняем…"
+
+#: includes/class-rpch-strings.php:319
+msgid "Changes not saved yet"
+msgstr "Есть несохранённые изменения"
+
+#: includes/class-rpch-strings.php:320
+msgid "Everything is saved"
+msgstr "Всё сохранено"
+
+#: includes/class-rpch-strings.php:321
+msgid "Save"
+msgstr "Сохранить"
+
+#: includes/class-rpch-strings.php:323
+msgid "Device"
+msgstr "Устройство"
+
+#: includes/class-rpch-strings.php:324
+msgid "Computer"
+msgstr "Компьютер"
+
+#: includes/class-rpch-strings.php:326
+msgid "From the makers of Rank+"
+msgstr "От создателей Rank+"
+
+#: includes/class-rpch-strings.php:327
+msgid ""
+"This free plugin is built by the team behind Rank+, the smart organic SEO "
+"platform: site audits, content and ongoing optimization, all from one "
+"dashboard."
+msgstr ""
+"Этот бесплатный плагин создан командой Rank+, умной платформы органического "
+"SEO: аудиты сайта, контент и постоянная оптимизация в одной панели "
+"управления."
+
+#: includes/class-rpch-strings.php:328
+msgid "Discover Rank+"
+msgstr "Узнать больше о Rank+"
+
+#: includes/class-rpch-strings.php:332
+msgid "Your form opens here."
+msgstr "Ваша форма откроется здесь."
